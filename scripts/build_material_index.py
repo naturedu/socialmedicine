@@ -74,7 +74,7 @@ def build():
         add('legacy-'+key,title,kind,page,legacy[key],'data/studio-legacy.json')
     pages=[]
     for p in sorted((R/'guides').rglob('*.html')):
-        title=re.search(r'<title>(.*?) · 普贤</title>',p.read_text(encoding='utf-8'))
+        title=re.search(r'<title>(.*?) · 思娴</title>',p.read_text(encoding='utf-8'))
         pages.append(dict(title=title[1] if title else p.stem,path=p.relative_to(R).as_posix()))
     add('reading-pages','完整方法与数据库阅读页','方法','method-garden.html#methods',pages,'guides/')
     for rec,page in zip(records[-len(pages):],pages):rec['url']=page['path'];rec['source']=page['path']

@@ -1,0 +1,67 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>精简研究与 Codex 维护技能 · 思娴 社医卫管科研助手</title><link rel="stylesheet" href="../guide.css"></head><body><header><a class="back" href="../index.html#methods">← 方法工作台</a><a href="../skills-hub.html">技能中心</a><a href="../database-skills.html">🌱 数据库</a><a href="../guides/method-map.html">🧭 逻辑地图</a><a href="../skills/README.md" download>下载 Markdown</a></header><main><aside aria-label="章节目录"><div class="toc">
+<ul>
+<li><a href="#_1">使用与兼容</a></li>
+<li><a href="#_2">验证与边界</a></li>
+</ul>
+</div>
+</aside><article><h1 id="codex">精简研究与 Codex 维护技能</h1>
+<p>这组技能将项目通用经验写成独立、按需加载的入口。既有方法教程、数据库说明和代码仍按原路径使用；本组不复制原始聊天、私人稿件、研究数据、账户配置或本机诊断报告。</p>
+<table>
+<thead>
+<tr>
+<th>技能</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="codex-performance-audit/SKILL.html">codex-performance-audit</a></td>
+<td>区分客户端卡顿、推理延迟与指令负担；只读规模审计</td>
+</tr>
+<tr>
+<td><a href="privacy-safe-skill-distillation/SKILL.html">privacy-safe-skill-distillation</a></td>
+<td>提炼通用方法、白名单隐私扫描和有范围的 GitHub 同步</td>
+</tr>
+<tr>
+<td><a href="research-state-handoff/SKILL.html">research-state-handoff</a></td>
+<td>保留权威成果、证据和未完成项的接续摘要</td>
+</tr>
+<tr>
+<td><a href="skills-paper/SKILL.html">skills-paper</a></td>
+<td>论文五步工作流：目标期刊抓文、顶刊范文与带图表框架、图表制作、去模板化文字、00—04完整投稿包审核；附初始化工具和九份工作台账</td>
+</tr>
+<tr>
+<td><a href="academic-paper-orchestrator/SKILL.html">academic-paper-orchestrator</a></td>
+<td>仅对跨阶段研究任务进行路由</td>
+</tr>
+<tr>
+<td><a href="paper-writing-workflow/SKILL.html">paper-writing-workflow</a></td>
+<td>证据驱动写作、普通返修和审稿回复</td>
+</tr>
+<tr>
+<td><a href="academic-cover-letter/SKILL.html">academic-cover-letter</a></td>
+<td>一页三段式学术投稿信，含院徽占位、可编辑 Word、中文原生批注与完整范例；覆盖首投、改投、返修和自然表达润色</td>
+</tr>
+<tr>
+<td><a href="academic-research-verification/SKILL.html">academic-research-verification</a></td>
+<td>分开核验文献身份、读取深度和论断支持</td>
+</tr>
+<tr>
+<td><a href="revision-control/SKILL.html">revision-control</a></td>
+<td>正式修订的版本、对象关系和用户确认状态</td>
+</tr>
+</tbody>
+</table>
+<h2 id="_1">使用与兼容</h2>
+<p>按需把某个完整技能目录安装到 Codex 的技能目录，或通过可用的 skill-installer 指定本仓库及对应路径。无需全部安装；有同名技能时先比较版本并备份，保留原有脚本/素材，不能直接覆盖整个目录。入口采用标准 <code>SKILL.md</code>，无需特定模型或新增插件。</p>
+<p>新会话可按任务自动发现，也可显式使用名称，例如 <code>$codex-performance-audit</code> 或 <code>$paper-writing-workflow</code>。本组不包含批注 UI；已有工作台应保留原本地实现和接口说明。</p>
+<p>投稿信可使用 <code>$academic-cover-letter</code>，例如：“根据我的当前稿件与目标期刊写一页三段式英文 cover letter，说明投稿信息、科学问题与证据支持的增量、期刊读者适配；去掉空泛套话，直接给可编辑 Word 并加通用中文写作批注。”完整技能目录包含入口、界面元数据、10 份按需参考、2 份工作材料和 3 份 Word 文件（填写版、批注版、完整合成范例）；无需另装插件。默认 A4、11 pt、连续三段正文，无分块小标题；期刊规则使用时仍须复查，必要披露优先于一页偏好。</p>
+<p>完整论文项目可使用 <code>$skills-paper</code>。它按需读取五步说明，先核对当前材料与目标期刊，再产出范文库、带图表框架、可编辑图表和完整稿件，最终按 <code>00_原始数据 / 01_CoverLetter / 02_TitlePage / 03_Manuscript / 04_Supplementary</code> 整理审核。随包 Python 标准库脚本可初始化目录和九份台账，也可生成文件哈希清单；清单不替代科学审核。原始数据默认内部留存，上传对象由明确的文件清单决定。 投稿审核另含声明逐项核对和问题闭环：事实来源、作者确认、实际落文及跨文件同步分别记录，覆盖19类声明，已提供且无冲突的信息不重复询问。</p>
+<p>框架分三层：入口仅保留任务选择和关键约束；参考资料只在相关分支读取；脚本承接可重复的确定性检查。全局指令不复制方法手册，不为普通局部修改建立整稿工作台，也不默认增加多代理或重复确认。</p>
+<h2 id="_2">验证与边界</h2>
+<p>Python 脚本仅用标准库。运行 <code>python -m unittest discover -s tests -p test_lean_skills.py</code> 检查隐私扫描的敏感字符串、不回显、路径越界、二进制和符号链接处理，以及规模统计。扫描清单为相对文件路径的 JSON 数组：</p>
+<pre><code class="language-sh">python skills/privacy-safe-skill-distillation/scripts/scan_release.py --root . --manifest skills/lean-release-manifest.json
+python skills/codex-performance-audit/scripts/inventory.py --root skills
+</code></pre>
+<p>自动扫描只是辅助，不能识别全部未公开研究信息或替代许可审查。体积降低不等于实测速度提升；减少描述和条件读取遵循 <a href="https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra">OpenAI 的技能精简建议</a>，配置应核对<a href="https://learn.chatgpt.com/docs/config-file/config-reference">当前文档</a>。</p>
+<p>代码与原创说明沿用仓库 <a href="../LICENSE">MIT 许可</a>。现有第三方技能、模板、论文和数据的许可不因此改变。</p><p class="note">思娴 · 社医卫管方法库 · 教学参数与代码接口需结合实际数据、软件版本和研究设计核对。</p></article></main><script defer src="../tracker.js?v=20261029complete1"></script><script type="module" src="../skill-usage.mjs?v=20261029complete1"></script></body></html>

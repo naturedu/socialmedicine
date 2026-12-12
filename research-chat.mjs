@@ -22,7 +22,7 @@ export async function initChat(){
  function track(id){window.puxianTrackChat?.(id);}
  function addUser(q){const row=node('article',undefined,'chat-message chat-user');row.append(node('span','你','chat-who'),node('p',q));log.append(row);intro.hidden=true;}
  function addReply(reply,restored=false){
-  const row=node('article',undefined,'chat-message chat-assistant');row.append(node('span','普贤 · 站内资料问答','chat-who'),node('h3',reply.title));
+  const row=node('article',undefined,'chat-message chat-assistant');row.append(node('span','思娴 · 站内资料问答','chat-who'),node('h3',reply.title));
   reply.paragraphs.forEach(p=>row.append(node('p',p)));
   for(const [i,section] of (reply.sections||[]).entries()){const container=reply.detailed?node('details',undefined,'research-analysis-section'):row;if(reply.detailed){container.open=i<2;container.append(node('summary',section.heading));row.append(container);}else container.append(node('h4',section.heading));const list=node('ul');for(const text of section.items||[])list.append(node('li',text));container.append(list);}
   for(const c of reply.codes||[]){const details=node('details',undefined,'chat-code');details.append(node('summary',`${c.lang.toUpperCase()} · ${c.heading}`));const pre=node('pre'),code=node('code',c.code);pre.append(code);details.append(pre);const copyCode=node('button','复制代码','chat-text-action');copyCode.type='button';copyCode.onclick=()=>copy(c.code);details.append(copyCode);row.append(details);}
@@ -36,7 +36,7 @@ export async function initChat(){
  function clear(){generation++;state={};turns=[];log.replaceChildren();intro.hidden=false;busy=false;send.disabled=false;input.value='';root.querySelectorAll('[data-research-field]').forEach(x=>x.value='');status.textContent='已开始新对话。';try{localStorage.removeItem(storageKey);}catch{}input.focus();}
  root.querySelector('#newChat').onclick=clear;
  root.addEventListener('click',e=>{const a=e.target.closest?.('a');if(a?.getAttribute('href')===new URL('#learn',location.href).href&&a.textContent==='完整阶段路线'){e.preventDefault();const route=document.querySelector('.route-fallback');if(route){route.open=true;route.scrollIntoView({behavior:'smooth',block:'start'});}}});
- root.querySelector('#exportChat').onclick=()=>{if(!turns.length){status.textContent='还没有可导出的对话。';return;}download('普贤-科研问答.txt',turns.map(t=>'问：'+t.q+'\n\n答：'+replyText(t.reply)).join('\n\n————\n\n'));track('chat_export');window.puxianTrack?.('file_download');};
+ root.querySelector('#exportChat').onclick=()=>{if(!turns.length){status.textContent='还没有可导出的对话。';return;}download('思娴-科研问答.txt',turns.map(t=>'问：'+t.q+'\n\n答：'+replyText(t.reply)).join('\n\n————\n\n'));track('chat_export');window.puxianTrack?.('file_download');};
  root.querySelectorAll('[data-chat-prompt]').forEach(b=>b.onclick=()=>{input.value=b.dataset.chatPrompt;form.requestSubmit();});
  form.addEventListener('submit',async e=>{
   e.preventDefault();let q=input.value.trim();if(busy||!q)return;const fields=[...root.querySelectorAll('[data-research-field]')].filter(x=>x.value.trim());if(fields.length)q+='\n'+fields.map(x=>x.dataset.researchField+'：'+x.value.trim()).join('；')+'；请生成详细研究方案';if(q.length>2000){status.textContent='请将单次问题缩短到 2,000 字以内。';return;}

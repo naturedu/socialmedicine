@@ -9,7 +9,7 @@ def build():
     source=R/'skills/references/visual-skill-sources.md'
     with zipfile.ZipFile(R/'data/figure-ppt-skills.zip','w',zipfile.ZIP_DEFLATED) as z:
         z.write(R/'LICENSE','LICENSE')
-        z.writestr('使用说明.txt','''普贤社会医学小助手 · 画图与PPT 12份技能
+        z.writestr('使用说明.txt','''思娴社会医学小助手 · 画图与PPT 12份技能
 
 每个目录含SKILL.md，可按所用AI工具的技能安装方式安装对应目录。
 每份均保留实际引用的质量手册、来源说明与本库原创辅助脚本，离开网站也可阅读。

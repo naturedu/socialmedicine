@@ -6,7 +6,7 @@ def build():
     codes=json.loads((R/'data/code-library.json').read_text(encoding='utf-8'))
     destination=R/'data/method-code-library.zip'
     with zipfile.ZipFile(destination,'w',zipfile.ZIP_DEFLATED) as z:
-        z.writestr('README.txt',f'''普贤社会医学方法与数据库代码包
+        z.writestr('README.txt',f'''思娴社会医学方法与数据库代码包
 
 当前索引{len(codes)}段教学代码，完整Skill及支持资源在skills/。
 snippets/保存每段代码；data/code-library.json和CSV保留原始来源行号、上下文和执行状态。

@@ -1,3 +1,9 @@
+# 思娴 社医卫管科研助手
+
+[科研工作台](https://naturedu.github.io/socialmedicine/) · [项目与导师检索](https://naturedu.github.io/socialmedicine/explore.html) · [技能中心](https://naturedu.github.io/socialmedicine/skills-hub.html) · [安装包](https://naturedu.github.io/socialmedicine/downloads/socialmedicineskills.zip)
+
+2026-12-12 更新。网站、主技能和安装包统一使用中文显示名，保留 socialmedicineskills 安装目录和旧链接。新增项目与导师查询页，和以往的主题汇总分开展示。仅公开检索必要的字段，不发布个人申请书、私人联络信息、未发表选题和本地工作文件。各库的来源、范围与状态见 [数据说明](data/explorer/README.md)。旧版汇总说明记录历史版本。
+
 
 ## CDRIP2026 政策文本数据库
 
@@ -17,7 +23,7 @@
 
 [政策时间线图文](guides/references/policy-timeline-publishing.html)与[研究记录整理](guides/references/research-record-curation.html)仅沉淀通用方法；本机项目索引、私稿和原始聊天未上传。
 
-# 普贤 · AI 互动与研究工作台
+## AI 互动与研究工作台
 
 ## 公开资料主题分析与常用入口
 
@@ -66,7 +72,7 @@ GitHub 自动累计附件下载计数，网页打开或刷新时从公开 API �
 
 ---
 
-# 普贤 · 社会医学与卫生事业管理
+# 思娴 · 社会医学与卫生事业管理
 
 面向卫生政策、医保、卫生经济／药物经济、卫生服务、医院管理、健康公平及社会决定因素的公开研究工作台。保留原有方法工具，新增可检索资料、标题／摘要选刊、期刊审读与医保改革时间线。绿色小叶子为站点标识。
 

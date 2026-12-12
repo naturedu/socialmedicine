@@ -407,7 +407,7 @@
   },
   "socialmedicineskills": {
     "id": "socialmedicineskills",
-    "label": "社医卫管 · 方法与证据工作台",
+    "label": "思娴 社医卫管科研助手",
     "category": "general",
     "file": "skills/socialmedicineskills.md",
     "guide": "guides/socialmedicineskills.html"

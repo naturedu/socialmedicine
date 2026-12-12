@@ -14,7 +14,7 @@
 
 大表使用 JSON/CSV 按条件检索，输出总命中和可复查 ID；页面分页不改变实际纳入数量。项目下载和外部来源回访需保持来源与日期。
 
-项目仅提供 HTML 汇总分析：`grants.html`、`nssfc-projects.html`、`nsfc-health.html`。这些资料不再提供逐项明细或数据文件。机器学习阅读页为 `prediction-models.html`。
+[项目与导师检索](https://naturedu.github.io/socialmedicine/explore.html)支持按年度、单位和题名查询。主题汇总见 grants.html、nssfc-projects.html 与 nsfc-health.html。
 
 ## 公开主题库
 

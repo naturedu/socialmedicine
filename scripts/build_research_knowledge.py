@@ -9,9 +9,14 @@ def title_key(s):return re.sub(r'[^\w]','',unicodedata.normalize('NFKC',s).lower
 def doi_key(s):return re.sub(r'^https?://(?:dx\.)?doi.org/','',s.lower().strip())
 def build():
  rows=[];bydoi={};bytitle={};duplicates=0
- for collection in ['studio-library','library']:
+ for collection in ['cdrip-public','studio-library','library']:
   for item in read(collection):
    r=dict(item);origin={'collection':collection,'id':str(r['id']),'verification':r.get('verified',r.get('verification','未另核验'))}
+   if collection=='cdrip-public':
+    origin['verification']=item['updated']
+    r=dict(id=item['id'].upper(),title=item['title'],journal='数据库介绍与引用',year=item['updated'][:4],
+           doi=doi_key(item['doi']),url=item['url'],text=' '.join([item['description'],item['contact'],'引用：'+item['citation']]),
+           sourceType='数据库级公开介绍',kind='数据库介绍',locator='CDRIP2026 公开介绍页',verified=item['updated'])
    segment={**origin,**{k:r[k] for k in ['text','locator','license','url','kind'] if k in r}}
    doi=doi_key(r.get('doi',''));title=title_key(r['title'])
    match=bydoi.get(doi) if doi else None
@@ -33,6 +38,6 @@ def build():
    if doi:bydoi[doi]=len(rows)
    rows.append(r)
  write('research-knowledge',rows)
- write('knowledge-coverage',{'updated':'2026-10-24','inputs':{c:len(read(c)) for c in ['studio-library','library']},'total':len(rows),'mergedDuplicates':duplicates,'journals':dict(Counter(r.get('journal','未分组') for r in rows)),'contentLevels':dict(Counter(r['contentLevel'] for r in rows)),'scope':'公开题录、摘要/许可片段、原创导读与方法；并非全文语料。按DOI或规范题名去重，origins保留原索引与核验状态。个人聊天和本地PDF不上传；没有模型训练。'})
+ write('knowledge-coverage',{'updated':'2026-12-12','inputs':{c:len(read(c)) for c in ['cdrip-public','studio-library','library']},'total':len(rows),'mergedDuplicates':duplicates,'journals':dict(Counter(r.get('journal','未分组') for r in rows)),'contentLevels':dict(Counter(r['contentLevel'] for r in rows)),'scope':'公开题录、摘要/许可片段、原创导读与方法；并非全文语料。按DOI或规范题名去重，origins保留原索引与核验状态。个人聊天和本地PDF不上传；没有模型训练。'})
  print('Unified public knowledge:',len(rows),'records;',duplicates,'duplicate index entries merged')
 if __name__=='__main__':build()

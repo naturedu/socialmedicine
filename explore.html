@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>项目与导师检索 · 思娴 社医卫管科研助手</title>
+<meta name="description" content="检索国家社科基金、教育部人文社科、国家自然科学基金、盖茨基金的项目记录，查阅博士后面上资助通知、院校和导师方向。">
+<meta name="theme-color" content="#153e31"><link rel="icon" href="studio-leaf.svg">
+<link rel="stylesheet" href="explore.css"><script type="module" src="explore.mjs"></script>
+</head>
+<body>
+<header><a href="index.html" class="brand"><img src="studio-leaf.svg" alt="" width="36" height="36">思娴 社医卫管科研助手</a>
+<div><a href="skills-hub.html">技能中心</a><a href="index.html#usage">使用总览</a></div></header>
+<main>
+<div class="intro"><div><div class="kicker">RESEARCH DIRECTORY</div><h1>项目与导师检索</h1></div><p>从一个题目出发，找到立项单位、学科和原始出处。<br>检索词仅在当前浏览器中处理。</p></div>
+<nav aria-label="选择资料库"><a href="#ns">国社科</a><a href="#mo">教育部人文社科</a><a href="#nf">国自然</a><a href="#ga">盖茨基金</a><a href="#post">博士后面上</a><a href="#un">院校与机构</a><a href="#me">导师</a></nav>
+<section class="search" aria-label="检索条件">
+ <div class="line"><h2 id="name">选择资料库</h2><div id="toggle"><button id="focus">领域专题</button><button id="full">原表库</button></div></div>
+ <p id="scope"></p>
+ <form><input id="q" type="search" maxlength="140" autocomplete="off" aria-label="检索内容" placeholder="题名、单位、负责人或批准号，多个词用空格隔开">
+ <select id="year" aria-label="年份"></select><select id="kind" aria-label="类别或状态"></select>
+ <button class="primary">检索</button><button id="reset" type="reset">重置</button></form>
+ <div id="examples"></div>
+</section>
+<div class="line heading"><h2 id="count" role="status" aria-live="polite">正在读取索引…</h2><a id="extra" href="grants.html">查看原站专题 ↗</a></div>
+<noscript>请开启 JavaScript 后使用检索，或从<a href="grants.html">项目专题</a>查阅静态汇总。</noscript>
+<div id="results"></div>
+<div class="pager" hidden><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></div>
+</main>
+<footer>来源与口径见<a href="https://github.com/naturedu/socialmedicine/tree/main/data/explorer">公开索引说明</a>。专题与原表有重合，不能相加。请以原始通知、院校当年招生目录和基金委查询结果为准。</footer>
+</body></html>

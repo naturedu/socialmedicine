@@ -320,7 +320,7 @@
   "skills": [
     {
       "id": "socialmedicineskills",
-      "label": "社医卫管 · 方法与证据工作台",
+      "label": "思娴 社医卫管科研助手",
       "category": "general",
       "opens": 6,
       "downloads": 4,
@@ -1086,7 +1086,7 @@
     "bySkill": [
       {
         "id": "socialmedicineskills",
-        "label": "社医卫管 · 方法与证据工作台",
+        "label": "思娴 社医卫管科研助手",
         "category": "general",
         "opens": 6,
         "downloads": 4,

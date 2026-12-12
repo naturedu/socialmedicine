@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Codex 性能与指令审计 · 思娴 社医卫管科研助手</title><link rel="stylesheet" href="../../guide.css"></head><body><header><a class="back" href="../../index.html#methods">← 方法工作台</a><a href="../../skills-hub.html">技能中心</a><a href="../../database-skills.html">🌱 数据库</a><a href="../../guides/method-map.html">🧭 逻辑地图</a><a href="../../skills/codex-performance-audit/SKILL.md" download>下载 Markdown</a></header><main><aside aria-label="章节目录"><div class="toc">
+<ul>
+<li><a href="#_1">只收集必要证据</a></li>
+<li><a href="#_2">选择与验证</a></li>
+</ul>
+</div>
+</aside><article><h1 id="codex">Codex 性能与指令审计</h1>
+<p>先区分输入/滚动卡顿、首个响应慢、持续思考慢、回答质量变化和单个工具等待。记录发生范围、客户端版本与一次可重复的操作；不要用技能文件大小推断界面故障。</p>
+<p>用户请求客户端更新、缓存清理或旧聊天整理时，按需读取 <a href="references/maintenance.html">维护与清理</a>。普通性能排查不自动扩大为删除、归档或软件升级。</p>
+<h2 id="_1">只收集必要证据</h2>
+<ul>
+<li>用 <code>scripts/inventory.py --root &lt;skills目录&gt;</code> 统计技能入口和描述长度。输出只有数量和大小，默认不输出路径或正文。</li>
+<li>本地核对当前模型、推理强度、可用内存和进程资源，以现场值为准，不沿用旧报告。本机默认配置不能证明网页模型或服务端路由。累计 CPU 时间不等于当前 CPU 占用；进程工作集之和也不是独占物理内存。</li>
+<li>检查全局和项目指令、重复触发器、串行工具链、无条件读取、重复确认及默认多代理检查。技能正文通常按需加载，不能把磁盘总量称为每轮上下文量。</li>
+<li>配置含私有路径和服务信息，只读取本次需要的字段。不要导出身份凭据、浏览器存储、原始会话或完整日志。</li>
+</ul>
+<h2 id="_2">选择与验证</h2>
+<p>保持用户选择的模型、推理强度和服务档位。用户愿意用较少思考换取速度时，再针对具体任务调整；用户反映回答质量下降时，不默认降低推理强度，也不把缓存清理称为恢复模型能力。可能额外计费的提速需另有授权。</p>
+<p>把冗长描述改成具体触发条件；把细分流程收进引用资料。合并入口前核对每个原能力仍可抵达；保留脚本、素材和原来源。不要只截断说明，也不要用上下文预算硬裁掉技能。</p>
+<p>先备份本次会改动的文件，记录哈希；逐项改动并验证解析、引用和现有能力。重启或新会话后，用同一任务比较；未做对照就只报告配置/体积变化，不声称速度提升。数据库、缓存和会话不因体积大而直接删除。退出应用后才能进行确有依据的缓存修复。</p>
+<p>参考当前<a href="https://learn.chatgpt.com/docs/config-file/config-reference">配置文档</a>及<a href="https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra">技能精简说明</a>。应用版本和配置项应以现场支持情况为准。</p><p class="note">思娴 · 社医卫管方法库 · 教学参数与代码接口需结合实际数据、软件版本和研究设计核对。</p></article></main><script defer src="../../tracker.js?v=20261029complete1"></script><script type="module" src="../../skill-usage.mjs?v=20261029complete1"></script></body></html>

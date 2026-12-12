@@ -63,7 +63,7 @@ export function makeReply(question,previous={},data={}){
  const state={...intent,topic:context};
  const finish=r=>({...r,state});
  if(intent.kind==='cdrip')return finish(cdripReply());
- if(/^(你好|您好|hello|hi|你能做什么)[！!。?？\s]*$/i.test(q))return finish(answer('你好，我是普贤。',['你可以问研究设计、方法与代码、院校方向、数据库、经典著作或项目题目。我会从站内资料整理回答，并给出出处。','当前是资料检索与规则问答，没有接入通用大语言模型。你可以继续补充背景，我会沿着这次问题查找。'],{suggestions:['DID 和断点回归怎么选？','中山大学和南方医科大学有哪些方向？','博士毕业设计从哪里开始？']}));
+ if(/^(你好|您好|hello|hi|你能做什么)[！!。?？\s]*$/i.test(q))return finish(answer('你好，我是思娴。',['你可以问研究设计、方法与代码、院校方向、数据库、经典著作或项目题目。我会从站内资料整理回答，并给出出处。','当前是资料检索与规则问答，没有接入通用大语言模型。你可以继续补充背景，我会沿着这次问题查找。'],{suggestions:['DID 和断点回归怎么选？','中山大学和南方医科大学有哪些方向？','博士毕业设计从哪里开始？']}));
  if(intent.kind==='methods'){
   const methods=(data.methods||[]).filter(m=>intent.methodIds.includes(m.id));
   if(!methods.length)return finish(answer('方法资料暂未找到',['请换用方法全名，或进入完整方法库。'],{status:'unmatched',sources:[source('完整方法与代码','methods.html')]}));
@@ -101,7 +101,7 @@ export function makeReply(question,previous={},data={}){
   return finish(answer(rows.length?'从核心问题读起。':'可以先指定一个主题。',[],{status:rows.length?'answered':'clarify',sections:rows.map(r=>({heading:r.zh+' · '+r.author,items:[r.idea,r.application]})),sources:rows.map(r=>source(r.title,r.url,r.edition)),suggestions:['医疗不确定性如何用于研究设计？']}));
  }
  if(intent.kind==='grants'){
-  return finish(answer('项目资料目前仅展示汇总分析。',['本站按领域相关资料整理，不是全国全部项目。国社科、教育部和国自然各自保留统计范围与状态说明；网页不展示人员、编号或逐项名单。'],{status:'answered',sources:[source('教育部与项目分析总览','grants.html#moe'),source('国社科主题与机构分析','nssfc-projects.html'),source('国自然经管与健康分析','nsfc-health.html'),source('盖茨基金公开项目与主题分析','gates-grants.html')],suggestions:['机器学习预测模型怎么验证？']}));
+  return finish(answer('按项目、单位或批准号查找资料。',['本站按领域相关资料整理，不是全国全部项目。打开项目与导师检索，选择相应基金和年份，再输入检索词。专题与原表库有重叠，公示和正式立项请分开核对。'],{status:'answered',sources:[source('项目与导师检索','explore.html'),source('教育部与项目分析总览','grants.html#moe'),source('国社科主题与机构分析','nssfc-projects.html'),source('国自然经管与健康分析','nsfc-health.html'),source('盖茨基金公开项目与主题分析','gates-grants.html')],suggestions:['机器学习预测模型怎么验证？']}));
  }
  if(intent.kind==='publicTopics'){
   const key=/盖茨|gates/i.test(context)?'gates':/管理世界/.test(context)?'management':'cns';

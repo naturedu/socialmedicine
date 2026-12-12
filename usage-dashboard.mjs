@@ -48,7 +48,7 @@ if(root){
   }catch{status.textContent=snapshot?`本次刷新失败，保留 ${time(snapshot.updatedAt)}（北京时间）的快照；不是最新数据。`:'统计暂时无法读取；未用 0 替代缺失数据。请稍后点击刷新或查看独立统计页。';}
   finally{busy=false;refresh.disabled=false;}
  }
- refresh.onclick=()=>load({force:true});csv.onclick=()=>{if(snapshot&&csvText!==null)save('普贤-访问与Skill统计-'+snapshot.today+'.csv',csvText,'text/csv;charset=utf-8');};json.onclick=()=>{if(snapshot)save('普贤-统计原始快照-'+snapshot.today+'.json',JSON.stringify(snapshot,null,2),'application/json');};
+ refresh.onclick=()=>load({force:true});csv.onclick=()=>{if(snapshot&&csvText!==null)save('思娴-访问与Skill统计-'+snapshot.today+'.csv',csvText,'text/csv;charset=utf-8');};json.onclick=()=>{if(snapshot)save('思娴-统计原始快照-'+snapshot.today+'.json',JSON.stringify(snapshot,null,2),'application/json');};
  document.addEventListener('click',e=>{const b=e.composedPath().find(x=>x instanceof Element&&x.getAttribute('data-tab')==='usage');if(b&&!loaded)load();});window.addEventListener('hashchange',()=>{if(location.hash==='#usage'&&!loaded)load();});if(location.hash==='#usage')load();
  window.addEventListener('puxian:tracked',()=>{if(!loaded)return;clearTimeout(timer);timer=setTimeout(()=>load(),1800);});
 }

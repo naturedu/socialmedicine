@@ -126,7 +126,7 @@ export function initUsageStatistics({read=fetchUsageStats}={}){
  }
  window.addEventListener('puxian:usage-data',event=>{try{render(event.detail);}catch{/* A malformed shared update cannot erase the last successful snapshot. */}});
  $('usageRefresh').onclick=()=>void load(true);
- $('usageExport').onclick=()=>{if(!snapshot)return;const anchor=node('a');anchor.href=URL.createObjectURL(new Blob([statisticsCsv(snapshot)],{type:'text/csv;charset=utf-8'}));anchor.download='普贤-完整使用统计-'+(dateOnly(snapshot.today)||'历史快照')+'.csv';anchor.dataset.puxianIgnore='true';anchor.click();setTimeout(()=>URL.revokeObjectURL(anchor.href),1000);};
+ $('usageExport').onclick=()=>{if(!snapshot)return;const anchor=node('a');anchor.href=URL.createObjectURL(new Blob([statisticsCsv(snapshot)],{type:'text/csv;charset=utf-8'}));anchor.download='思娴-完整使用统计-'+(dateOnly(snapshot.today)||'历史快照')+'.csv';anchor.dataset.puxianIgnore='true';anchor.click();setTimeout(()=>URL.revokeObjectURL(anchor.href),1000);};
  const source=$('usageSourceLink');if(source)source.href=SERVICE;
  void load();
 }
