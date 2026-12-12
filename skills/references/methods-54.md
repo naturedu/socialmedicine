@@ -3,7 +3,7 @@ name: socialmedicineskills
 description: 社医卫管方法学速查手册：覆盖研究设计、统计分析、卫生经济、因果推断、数据科学、理论框架与定性与结构方程专题共 54 个方法，每条给出适用场景、要点、Stata/R 核心代码、报告要点与常见错误；深度教程见同目录九份 Skill。
 ---
 
-# Skill：socialmedicineskills —— 社医卫管方法学速查手册（54 条）
+# 思娴 社医卫管科研助手 · 方法学速查手册（54 条）
 
 **版本** 1.0 · **作者** 杜思娴 (Du Sixian) · **许可** MIT · **更新** 2026-10-23
 
@@ -1476,6 +1476,6 @@ fzcalc zy, low(60) cross(75) high(90)
 
 ## 引用 / Citation
 
-中文：杜思娴. socialmedicineskills：社医卫管方法学速查手册 [EB/OL]. (2026). https://naturedu.github.io/socialmedicine/.
+中文：杜思娴. 思娴 社医卫管科研助手 · 社医卫管方法学速查手册 [EB/OL]. (2026). https://naturedu.github.io/socialmedicine/.
 
-English: Du, S. (2026). *socialmedicineskills: A methods quick-reference for social medicine and health management* [Skill definition]. https://naturedu.github.io/socialmedicine/.
+English: Du, S. (2026). *Sixian Social Medicine Research Assistant: A methods quick-reference for social medicine and health management* [Skill definition]. https://naturedu.github.io/socialmedicine/.

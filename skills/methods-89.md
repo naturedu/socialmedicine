@@ -3,7 +3,7 @@ name: socialmedicineskills
 description: 社医卫管方法学手册：89种方法、10大类，含研究设计、计量模型、因果推断、证据综合、模拟和AI评价。按逻辑框架选择与解释方法。
 ---
 
-# Skill：socialmedicineskills —— 社医卫管方法学速查手册（89 条）
+# 思娴 社医卫管科研助手 · 方法学速查手册（89 条）
 
 **版本** 1.0 · **作者** 杜思娴 (Du Sixian) · **许可** MIT · **更新** 2026-10-23
 
@@ -1687,9 +1687,9 @@ fzcalc zy, low(60) cross(75) high(90)
 
 ## 引用 / Citation
 
-中文：杜思娴. socialmedicineskills：社医卫管方法学速查手册 [EB/OL]. (2026). https://naturedu.github.io/socialmedicine/.
+中文：杜思娴. 思娴 社医卫管科研助手 · 社医卫管方法学速查手册 [EB/OL]. (2026). https://naturedu.github.io/socialmedicine/.
 
-English: Du, S. (2026). *socialmedicineskills: A methods quick-reference for social medicine and health management* [Skill definition]. https://naturedu.github.io/socialmedicine/.
+English: Du, S. (2026). *Sixian Social Medicine Research Assistant: A methods quick-reference for social medicine and health management* [Skill definition]. https://naturedu.github.io/socialmedicine/.
 ## H 类：证据综合
 
 ### H1 系统评价与证据分级

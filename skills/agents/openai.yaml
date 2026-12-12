@@ -1,0 +1,4 @@
+interface:
+  display_name: "思娴 社医卫管科研助手"
+  short_description: "查询社医卫管项目、研究方法、院校方向与写作指南"
+  default_prompt: "请使用 $socialmedicineskills 梳理研究问题，核对数据来源、设计条件和相关的研究项目。"

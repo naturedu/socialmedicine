@@ -74,11 +74,12 @@ def build():
         add('legacy-'+key,title,kind,page,legacy[key],'data/studio-legacy.json')
     pages=[]
     for p in sorted((R/'guides').rglob('*.html')):
-        title=re.search(r'<title>(.*?) · 思娴</title>',p.read_text(encoding='utf-8'))
-        pages.append(dict(title=title[1] if title else p.stem,path=p.relative_to(R).as_posix()))
+        title=re.search(r'<title>(.*?)</title>',p.read_text(encoding='utf-8'))
+        label=title[1].removesuffix(' · 思娴 社医卫管科研助手').removesuffix(' · 思娴') if title else p.stem
+        pages.append(dict(title=label,path=p.relative_to(R).as_posix()))
     add('reading-pages','完整方法与数据库阅读页','方法','method-garden.html#methods',pages,'guides/')
     for rec,page in zip(records[-len(pages):],pages):rec['url']=page['path'];rec['source']=page['path']
-    payload=dict(updated='2026-10-24',count=len(records),collections=collections,records=records)
+    payload=dict(updated='2026-12-12',count=len(records),collections=collections,records=records)
     (R/'data/material-index.json').write_text(json.dumps(payload,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
     print('PUBLIC INDEX',len(records),'records',len(collections),'collections')
 if __name__=='__main__':build()

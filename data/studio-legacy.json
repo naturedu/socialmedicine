@@ -661,6 +661,37 @@
         "主题分析",
         "覆盖核验"
       ]
+    },
+    {
+      "icon": "🎭",
+      "name": "模拟与标准化病人 SP / USP",
+      "file": "standardized-patient-skill.md",
+      "group": "evidence",
+      "desc": "用训练过的扮演者在统一情境下测量服务过程，区分教学考核与未预先告知的质量研究。",
+      "tags": [
+        "标准化病人",
+        "模拟病人",
+        "SP",
+        "USP",
+        "OSCE",
+        "服务质量"
+      ]
+    },
+    {
+      "icon": "🌱",
+      "name": "实施科学：从框架到研究设计",
+      "file": "implementation-science-skill.md",
+      "group": "evidence",
+      "desc": "区分服务干预与实施策略，把障碍、策略、实施结局、健康结局和持续使用连接到具体设计。",
+      "tags": [
+        "实施科学",
+        "CFIR",
+        "RE-AIM",
+        "Proctor",
+        "ERIC",
+        "hybrid",
+        "StaRI"
+      ]
     }
   ],
   "METHODS": [
