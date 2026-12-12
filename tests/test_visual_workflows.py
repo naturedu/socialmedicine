@@ -51,6 +51,10 @@ class VisualTests(unittest.TestCase):
         self.assertEqual(len(rows),12);self.assertEqual(len({x['id'] for x in rows}),12)
         old=json.loads(subprocess.check_output(['git','show','728fc01:data/studio-legacy.json'],cwd=R).decode('utf-8'))
         current=json.loads((R/'data/studio-legacy.json').read_text(encoding='utf-8'))
+        # The handbook was rebranded. Keep the path, order and all other historical metadata fixed.
+        handbook, = (row for row in old['SKILLS'] if row['file']=='methods-89.md')
+        self.assertEqual(handbook['name'], 'socialmedicineskills 方法学速查手册')
+        handbook['name'] = '思娴 社医卫管科研助手 · 方法学速查手册'
         self.assertEqual(current['SKILLS'][:len(old['SKILLS'])],old['SKILLS'])
         for key in old:
             if key!='SKILLS':self.assertEqual(current[key],old[key],key)

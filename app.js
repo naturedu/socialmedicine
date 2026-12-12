@@ -523,7 +523,7 @@ const SKILLS = [
   { name: 'DDD 三重差分助手', file: 'ddd-skill.md', group: 'policy', tags: ['因果推断', '政策评估'], desc: '双重差分之差：三维交互识别（如集采×医院类型×品种类型），与 DID 的分解对照。', icon: 'DDD' },
   { name: 'Meta 分析助手', file: 'meta-analysis-skill.md', group: 'stats', tags: ['证据综合'], desc: '系统评价效应合并：OR/RR/SMD、固定与随机效应、异质性、森林图、发表偏倚、PRISMA。', icon: 'Meta' },
   { name: '定性方法与结构方程专题', file: 'sem-qca-qualitative-skill.md', group: 'theory', tags: ['质性研究', 'SEM/fsQCA'], desc: '扎根理论 / SEM / 多层SEM / fsQCA：lavaan、QCA 与 Stata sem/gsem/fuzzy 全程代码。', icon: 'SEM' },
-  { name: 'socialmedicineskills 方法学速查手册', file: 'references/methods-54.md', group: 'stats', tags: ['速查', '54 条'], desc: '54 个方法速查：适用 / 要点 / Stata-R 核心代码 / 报告要点 / 常见错误；含理论框架 F 类与专题 G 类。', icon: '速查' },
+  { name: '思娴 社医卫管科研助手 · 方法学速查手册', file: 'references/methods-54.md', group: 'stats', tags: ['速查', '54 条'], desc: '54 个方法速查：适用 / 要点 / Stata-R 核心代码 / 报告要点 / 常见错误；含理论框架 F 类与专题 G 类。', icon: '速查' },
   { name: '学术写作规范润色', file: 'academic-copyediting-skill.md', group: 'writing', tags: ['写作'], desc: '中文学术文本标点、句式、冗余与结构规范；写作质量工具，明确不做检测器规避。', icon: '润色' },
 ];
 
