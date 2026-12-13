@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>社会医学 AI 赋能教程｜思娴 · 社医卫管</title>
+  <meta name="description" content="用一篇长护险论文，学会安装智能体、核验文献、根据课题组和基金选题、准备申博与求职，以及对照议程找到值得请教的嘉宾。附可复制的提问和公众号排版。">
+  <meta name="theme-color" content="#fafbf5">
+  <meta property="og:title" content="社会医学 AI 赋能教程">
+  <meta property="og:image" content="https://naturedu.github.io/socialmedicine/ai-guide/cover.jpg">
+  <meta property="og:description" content="从第一篇论文到第一次学术交流，五步带你把 AI 用在自己的研究里。">
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="guide.css">
+  <script defer src="guide.js"></script>
+</head>
+<body id="top">
+<a href="#agent" class="skip">跳到正文</a>
+<header class="mast">
+  <div class="wrap bar">
+    <a href="#top" class="brand"><img src="mark.svg" width="41" height="41" alt="">思娴<span>·</span>社医卫管</a>
+    <nav id="nav" aria-label="主导航">
+      <a href="#top" class="home">教程首页</a>
+      <button data-panel="prompts">提示词库</button>
+      <button data-panel="resources">资源导航</button>
+      <button data-panel="match">参会助手</button>
+    </nav>
+    <a class="git" href="https://github.com/naturedu/socialmedicine/tree/main/ai-guide" target="_blank" rel="noopener"><i data-icon="github"></i>GitHub</a>
+    <button id="menu" aria-label="切换导航" aria-expanded="false" aria-controls="nav"><i data-icon="menu"></i></button>
+  </div>
+  <div class="track"><div id="read-progress"></div></div>
+</header>
+<main>
+  <div class="intro">
+    <div class="wrap hero">
+      <div class="words">
+        <div class="kicker"><i data-icon="cap"></i>研究生实战指南<span></span><i data-icon="time"></i>约 10 分钟</div>
+        <h1>社会医学 <em>AI 赋能<svg viewBox="0 0 220 22" preserveAspectRatio="none" aria-hidden="true"><path d="M4 12Q89 -6 211 7L217 12Q118 8 9 21L12 17L2 17Z" fill="#f7c549"/><path d="M24 20 Q127 3 219 15" fill="none" stroke="#f8c449" stroke-width="2"/></svg></em>教程</h1>
+        <p>跟着一篇长护险论文，学会用智能体查文献、选课题，<br class="wide">再把研究进展用在申博、求职和学术交流中。</p>
+        <div class="actions">
+          <a class="btn primary" href="#agent"><i data-icon="book"></i>开始阅读</a>
+          <button class="btn outline" data-panel="wechat"><i data-icon="wechat"></i>公众号排版</button>
+        </div>
+      </div>
+      <img class="scene" width="1672" height="941" fetchpriority="high" src="researcher.webp" alt="社会医学研究生在智能体的陪伴下阅读文献、做笔记">
+    </div>
+  </div>
+  <div class="wrap layout">
+    <aside class="rail">
+      <button class="dirhead" aria-controls="chapters" aria-expanded="false"><i data-icon="list"></i><span>教程目录</span><b id="count">01 / 05</b><i data-icon="chev"></i></button>
+      <nav id="chapters" aria-label="文章目录">
+        <a class="here" aria-current="location" href="#agent"><i data-icon="bot"></i><span>拥有一个智能体</span></a>
+        <a href="#search"><i data-icon="search"></i><span>检索与核验文献</span></a>
+        <a href="#topic"><i data-icon="bulb"></i><span>从课题和资助中选题</span></a>
+        <a href="#career"><i data-icon="cap"></i><span>准备申博与求职</span></a>
+        <a href="#meeting"><i data-icon="users"></i><span>带着问题参加学术会议</span></a>
+      </nav>
+      <div class="railbase"><button data-panel="prompts"><i data-icon="copy"></i>查看全部提示词</button></div>
+    </aside>
+    <article id="article">
+      <section id="agent">
+        <h2><span>01</span>先拥有一个智能体</h2>
+        <p>组会上，老师问你，<strong>“长期护理保险试点后，家属每月能少照护几个小时？”</strong></p>
+        <p>如果 AI 只回一句“照护负担明显减轻”，你还是答不上来。试试把一篇论文交给智能体，让它自己找到结果表、提取数字，再把原文位置标给你。</p>
+        <h3>用 Codex 完成第一次读表练习</h3>
+        <ol class="setup">
+          <li><b>安装并登录。</b>在电脑上打开 <a href="https://chatgpt.com/download/">ChatGPT 官方下载页</a>，按系统安装桌面端，登录后打开 Codex。已有 Codex 的同学可以直接新建任务。</li>
+          <li><b>准备一个练习文件夹。</b>新建“长护险组会”，放入<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11227048/">这篇开放获取论文</a>的 PDF。在应用里选中这个文件夹，只开放本次练习需要的文件。没有 PDF 时，也可以直接把全文链接交给能联网的智能体。</li>
+          <li><b>先让它读一张表。</b>复制下面的指令，等它交出读表笔记。再自己打开表 1，看一眼列名、正负号和时间单位。遇到读取失败，可以把带表注的表格粘贴进去。</li>
+        </ol>
+        <blockquote data-title="第一次读表"><p>请阅读我提供的长护险论文，找到表 1。分别摘出配偶、子女及孙辈照护时间的平均变化，标明原始行列、单位和对应表注。用一句中文解释负号的含义。把结果整理成组会笔记，读不到的地方留空，别猜。</p></blockquote>
+        <div class="note"><b>核对答案</b><p>Pei 等人的研究估计，配偶每月提供的照护平均减少约 <strong>8.5 小时</strong>，子女及孙辈合计约减少 <strong>2.7 小时</strong>。在<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11227048/#T1">表 1</a> 找到 ATT 这一行，第 3 列是 −8.475，第 2 列是 −2.707。表头写的是小时，每月这个口径要回到结果段核实。</p></div>
+      </section>
+      <section id="search">
+        <h2><span>02</span>让智能体帮你检索文献</h2>
+        <p>读到这里，你可能会追问，配偶省下来的时间去了哪里？找下一篇论文时，试试把问题分成三组词。第一组是<strong>政策</strong>，第二组是<strong>谁在照护</strong>，第三组是<strong>你想观察的变化</strong>。</p>
+        <h3>先试一遍，再加限制</h3>
+        <p>在知网的主题检索里，第一组输入“长期护理保险”或“长护险”，第二组输入“家庭照护”或“非正式照护”，两组之间选“并且”。先看题名和摘要，再试着加“配偶”“劳动参与”或“时间利用”。一次把所有词都填上，容易漏掉用词不同的研究。</p>
+        <p>在 <a href="https://pubmed.ncbi.nlm.nih.gov/?term=%22long-term+care+insurance%22+AND+%28%22informal+care%22+OR+caregiver%2A+OR+carer%2A%29+AND+China">PubMed 试跑英文检索</a>，再用题名找回第一步那篇文章。没搜到时，先检查摘要中用的是 carers 还是 caregivers。</p>
+        <div class="query" data-title="英文检索式"><code>"long-term care insurance" AND ("informal care" OR caregiver* OR carer*) AND China</code></div>
+        <h3>把经常重复的操作交给 Skills</h3>
+        <p>Skill 是一套可以重复调用的操作说明。找中文文献可以看 <a href="https://github.com/cookjohn/cnki-skills">CNKI Skills</a>，追踪谁引用了这篇论文可以看 <a href="https://github.com/cookjohn/gs-skills">Google Scholar Skills</a> 或 <a href="https://github.com/cookjohn/wos-skills">Web of Science Skills</a>，在 ScienceDirect 里找论文可以看 <a href="https://github.com/cookjohn/sd-skills">SD Skills</a>。</p>
+        <p>上面四个项目面向 Claude Code，先看各自的说明和浏览器要求。使用 Codex 的同学可以按<a href="https://github.com/longkou1988/cnki-skills">这个知网技能包的 Codex 说明</a>安装基础包，再开一个会话，试着调用 <code>$cnki-search</code> 搜“长期护理保险”。数据库仍需相应的访问权限。没有安装技能也能手动导出题录，让 AI 帮你整理。</p>
+        <p class="fine"><b>找工具时多问一句。</b>遇到“CVS Gills”“SSS skills”这类尚未核实的口述名称，可以请分享者给出仓库链接，再核对作者、数据库和适用平台。别让模型凭读音猜安装命令。</p>
+        <blockquote data-title="检索与核验"><p>围绕“中国长护险试点与家庭照护时间”，请先列出中英文检索词。记录实际查过的数据库、检索式、日期和命中数，未执行的标清楚。先给我 5 篇最相关的原始研究，按题名、作者、年份、DOI 或 PMID、样本、照护者身份、时间单位和原文位置制表。把仅见摘要和已读全文的记录分开。以 PMID 38393966 为起点，检查还有哪些研究引用了它。</p></blockquote>
+        <p><strong>交给导师之前，自己点开每一条链接。</strong>拿样本文献试试，<a href="https://pubmed.ncbi.nlm.nih.gov/38393966/">PMID 38393966</a> 对应的标题、作者和年份对得上吗？照护时间是按周还是按月算？摘要没有写的细节就留给全文核对。</p>
+      </section>
+      <section id="topic">
+        <h2><span>03</span>从课题组和资助项目里找选题</h2>
+        <p>刚进组，不妨先问师兄师姐要三样东西。<strong>一篇组里做过的论文，一份你有权使用的数据字典，一份尚未解决的问题清单。</strong>有其中两样，你和大语言模型的讨论就会具体很多。</p>
+        <h3>查一查，这个方向谁做过，谁资助过</h3>
+        <p>还是那篇长护险论文。翻到文末的 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11227048/#s23">Funding</a>，可以看到广东省基础与应用基础研究基金和编号 <strong>2022A1515110721</strong>。这就找到了一条真实的资助线索。原项目叫什么、资助哪些内容，还得回到立项材料核实。</p>
+        <p>再去<a href="https://naturedu.github.io/socialmedicine/explore.html">社医卫管项目与导师检索</a>，分别查“长护险”“失能老人”“家庭照护”。把相近项目的题名、负责人、单位、批准号和年份记下来，对照原始公告，分清拟立项、正式立项和已结题。搜不到某项地方基金，也可能是检索库没有收录。</p>
+        <h3>把大题目改到能动手</h3>
+        <p>“长护险能否减轻家庭负担”已经有人做过。你可以接着问，<strong>配偶少做了几小时照护，休息时间就一定增加了吗？</strong>如果问卷只问照护时长，没有问休息，就没法直接回答。先核对题项，再决定要换结局、换数据，还是做访谈。</p>
+        <blockquote data-title="选题与研究设计"><p>我会提供课题组论文、已核实的资助项目、数据字典和剩余时间。请优先沿用组里有积累或已有资助依据的方向，提出三个能在期限内检验的问题。每题列出已有结论、新问题、所需变量及题号、比较组、主要偏差和一周内能做的预分析。找不到关键变量的题目请说明缺口。最后推荐一个题目，并替持反对意见的导师写出最有力的质疑。</p></blockquote>
+        <h3>先用一周试做</h3>
+        <p>拿到授权后，先选一轮数据，统计有多少户能识别配偶、多少户有照护时长，再比较能配对和不能配对的家庭在年龄、失能程度上有什么差别。让模型写出清洗步骤，自己抽几户逐条复算。如果两组差得很远，就先和导师讨论样本选择问题，再决定是否扩展到多轮数据。</p>
+        <div class="note"><b>下次组会带一页纸</b><p>写清楚研究对象、比较对象、结局和时间。附一张变量可用性表，再列出一个需要导师拍板的问题。比如，能否把老人和配偶在同一轮问卷中的回答准确对应起来？</p></div>
+      </section>
+      <section id="career">
+        <h2><span>04</span>定期汇报进展，准备申博和求职</h2>
+        <p>“我现在够不够格读博？”单问这一句，AI 很容易只给你鼓励。可以换个做法。每周把<strong>亲手做了什么、留下了什么证据、还卡在哪里</strong>写成一段进展。每月挑一次，把几周的记录和真实的招生简章、岗位公告放在一起看。</p>
+        <h3>同一段经历，换三个角度追问</h3>
+        <p>“本周我复核了长护险论文的两列估计值，做了一份变量表，但还不能把受访者和配偶配对。”把这段进展交给智能体，请它分别扮演目标导师、课题组同伴和招聘负责人，分三轮提问。再带着分歧找导师或前辈核实。</p>
+        <ul>
+          <li><b>导师可能问</b>　配对失败的家庭有什么共同特征？它会怎样影响你能回答的问题？</li>
+          <li><b>同伴可能问</b>　换我接手，凭你的说明能复查这两列数字吗？</li>
+          <li><b>招聘负责人可能问</b>　如果只有一页纸，你怎样向医保办解释这项发现和它的局限？</li>
+        </ul>
+        <h3>先找攻略，再核对条件</h3>
+        <p><strong>申博。</strong>用“目标学院＋申请考核＋年份＋经验”找准备思路。把经验帖中的笔试、面试和联系导师建议按院校、年份分开，避免照搬往届要求。到<a href="https://yz.chsi.com.cn/">研招网</a>和学院当年官网查招生方向、资格、时间和材料。选一篇目标导师的近作，写清你会接着做哪一步。让导师看过研究计划和简历，再按简章完成网报并保存回执。</p>
+        <p><strong>求职。</strong>先查“医院医保办＋面试复盘”，整理常见的业务题。再搜“医院医保办＋社会医学与卫生事业管理＋招聘”。把原始公告交给<a href="https://github.com/naturedu/socialmedicine-occupationskills">社医卫管求职技能</a>，逐字比对专业名称、学历和经历。做过医保课题能展示能力，专业是否符合报名要求，仍要看招聘方怎么写。</p>
+        <blockquote data-title="个人进展与申请评估"><p>这是我的脱敏月报、代表作中我负责的部分、兴趣和现实限制，以及目标项目或岗位的原始公告。请依次从导师、合作同伴、用人方视角各追问我一个问题，每次等我回答。再从研究独立性、方法能力、沟通、方向契合度、报考资格和个人偏好六方面评估，区分证据、推测和待确认事项。分别给出申博、求职的材料清单、截止日期、未来四周行动和需要向真人求证的问题。不要编造录取概率。</p></blockquote>
+        <p>只提供经允许分享的材料。隐去联系方式、证件号、受访者信息和未公开的项目细节。AI 可以帮你排出补材料的先后顺序，最终去哪里，还要把你愿意做的工作和能接受的生活放进去考虑。</p>
+      </section>
+      <section id="meeting">
+        <h2><span>05</span>带着问题去参加学术会议</h2>
+        <p>拿到会议议程时，先问自己一句，<strong>“我现在最想解决的困难是什么？”</strong>把这句话、你的研究方向和嘉宾名单放在一起。哪怕只安排两次交流，也尽量在会前弄清楚，为什么是这两个人。</p>
+        <h3>把名单读成一张会面计划</h3>
+        <p>假设你正为“老人和配偶的数据能不能配上”发愁，下面三场报告，你会先去哪一场？</p>
+        <div class="contrast">
+          <p><b>优先听 · 家庭追踪调查中的成员匹配</b>报告直接涉及家庭成员怎样跨轮次对应。可以问，“配偶没有连续受访时，您怎么记录这些家庭，又怎么做敏感性分析？”</p>
+          <p><b>随后听 · 长护险居家服务的落地</b>适合确认政策口径。可以问，“文件公布和首批家庭实际用上服务之间隔了多久？您用哪个日期界定试点开始？”</p>
+          <p><b>先看摘要 · 老龄社会的宏观趋势</b>能补充研究背景，现有议程还看不出是否讲到匹配方法。时间冲突时，先留给前两场。</p>
+        </div>
+        <p class="fine">以上为虚构议程示例。实际参会时，请用公开议程、本人主页及近期论文核对嘉宾身份和专长。</p>
+        <blockquote data-title="会议嘉宾匹配"><p>我的研究方向是【方向】，现在卡在【具体困难】，我可以分享【自己的工作】。请对照以下公开议程和嘉宾名单，结合能核实的近期论文，选出最值得请教的两三位。逐人列出报告时间和地点、相关证据及出处、能请教的具体问题、我能提供的材料和一句自然的开场白。遇到同名、时间冲突或资料不足请标明。不要按头衔排序，也不要预判对方一定愿意合作。</p></blockquote>
+        <div class="try"><div><h3>试着排一次自己的会议</h3><p>填入研究难题和公开议程，整理一份会前交流清单。</p></div><button class="btn primary" data-panel="match"><i data-icon="users"></i>打开参会助手</button></div>
+        <h3>见到人之后，先问一个能回答的问题</h3>
+        <p>“老师您好，您刚才讲到跨轮次配对。我也在看长护险和家庭照护，部分配偶只出现了一轮。您当时怎么判断这些家庭该不该保留？”</p>
+        <p>说完停下来，听对方怎么答。征得同意后，会后再发一封简短的感谢邮件，附上你答应分享的那张变量表。等你真的试过对方的建议，再告诉对方哪一步有用、哪一步还有困难。</p>
+        <p class="closing">一开始，你只是想查清“少了几小时”。等你能说清楚这 8.5 小时是怎么算的、哪些家庭可能没有被算进去，你就有了一个值得带去见导师、见同行的研究问题。</p>
+      </section>
+      <footer class="end"><p>思娴 · 社医卫管</p><div><button data-panel="resources">查看资料来源</button><a href="#top">回到顶部</a></div></footer>
+    </article>
+  </div>
+</main>
+<dialog id="panel" aria-labelledby="panel-title">
+  <div class="panel-head"><h2 id="panel-title"></h2><button class="x" aria-label="关闭窗口" id="close"><i data-icon="x"></i></button></div>
+  <div id="panel-body"></div>
+</dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
