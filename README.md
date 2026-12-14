@@ -5,6 +5,20 @@
 2026-12-12 更新。网站、主技能和安装包统一使用中文显示名，保留 socialmedicineskills 安装目录和旧链接。新增项目与导师查询页，和以往的主题汇总分开展示。仅公开检索必要的字段，不发布个人申请书、私人联络信息、未发表选题和本地工作文件。各库的来源、范围与状态见 [数据说明](data/explorer/README.md)。旧版汇总说明记录历史版本。
 
 
+## 社医数据库 01—05
+
+[打开五库检索页](https://naturedu.github.io/socialmedicine/databases/)。多个检索词用空格分隔，可查详情、收藏条目、复制检索链接或导出 CSV。检索在浏览器中运行。
+
+| 检索入口 | 示例 | 公开来源 |
+| --- | --- | --- |
+| [01 医保支付改革](https://naturedu.github.io/socialmedicine/databases/#db=01) | 特例单议 | [10.5281/zenodo.25120725](https://doi.org/10.5281/zenodo.25120725) |
+| [02 医保公众态度与政府宣传](https://naturedu.github.io/socialmedicine/databases/#db=02) | 异地就医 | [网站公开包](https://naturedu.github.io/health-insurance/database.zip) |
+| [03 境外人员来华就医](https://naturedu.github.io/socialmedicine/databases/#db=03) | YouTube 正面 | [10.5281/zenodo.25127163](https://doi.org/10.5281/zenodo.25127163) |
+| [04 科研资助](https://naturedu.github.io/socialmedicine/databases/#db=04) | 长期护理保险 | [10.5281/zenodo.25124741](https://doi.org/10.5281/zenodo.25124741) |
+| [05 博士论文](https://naturedu.github.io/socialmedicine/databases/#db=05) | 华中科技大学 农村 | [10.5281/zenodo.25190260](https://doi.org/10.5281/zenodo.25190260) |
+
+全库检索把 01 和 02 中按编号对应、释义相同的 307 条记录合并，保留双编号。02 的 1,204 条历史检索式、79 组汇总和 03 的 85 行附表各自独立检索。04 的公示或待核记录不能计为正式立项。05 只展示已公开的汇总，检索项数不能解释为论文总量。
+
 ## 社会医学与卫生事业管理博士论文图谱
 
 [探索交互图表](https://naturedu.github.io/socialmedicine/dissertations/) · [图文解读](https://naturedu.github.io/socialmedicine/dissertations/wechat.html) · [一页图解](dissertations/brief.pdf) · [汇总数据库与口径](dissertations/)

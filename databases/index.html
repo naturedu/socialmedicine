@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0d433d">
+<meta name="referrer" content="no-referrer">
+<title>社医数据库检索 · 思娴</title>
+<meta name="description" content="一站检索社医数据库 01—05 的医保支付改革、公众态度与政府宣传、来华就医、科研资助和博士论文匿名统计。">
+<link rel="icon" href="../studio-leaf.svg">
+<link rel="stylesheet" href="search.css">
+</head>
+<body>
+<a class="skip" href="#q">跳到检索框</a>
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.3"/><path d="m16 16 5 5"/></symbol>
+<symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.6L5 21V4a1 1 0 0 1 1-1z"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6v15m0-15C9 3 6 3 2 4v15c4-1 7-1 10 2 3-3 6-3 10-2V4c-4-1-7-1-10 2Z"/></symbol>
+<symbol id="i-ext" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="m9 15 6-6m-5 0 4-4a4.5 4.5 0 1 1 6 6l-4 4m-2 0-4 4a4.5 4.5 0 1 1-6-6l4-4"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 5v15h17M8 15h8M8 11h5M8 7h11"/></symbol>
+</svg>
+<header><div class="wrap top">
+<a class="brand" href="https://naturedu.github.io/socialmedicine/"><svg viewBox="0 0 64 64" width="33" height="33" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#166657"/><path d="M47 15C25 13 15 24 18 38c3 11 18 12 24 1 4-7 3-15 5-24Z" fill="#f0f6d6"/><path d="M17 49c6-14 14-23 25-30M27 34l-2-10m8 3 7 1" stroke="#166657" stroke-width="2" stroke-linecap="round" fill="none"/></svg>思娴<span>社医卫管科研助手</span></a>
+<nav aria-label="检索工具"><button id="help"><svg class="ico"><use href="#i-book"/></svg>检索指南</button><button id="fav" aria-pressed="false"><svg class="ico"><use href="#i-bookmark"/></svg>收藏<span id="num">0</span></button><a class="home" href="https://naturedu.github.io/socialmedicine/">返回主页<svg class="ico"><use href="#i-ext"/></svg></a></nav>
+</div></header>
+<main>
+<div class="hero">
+<svg id="waves" viewBox="0 0 815 272" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"></svg>
+<div class="wrap stage">
+<div class="headline"><h1 id="heading">社医数据库检索</h1><span id="scope">全库检索</span></div>
+<form id="search" role="search"><svg class="ico"><use href="#i-search"/></svg><input id="q" type="text" autocomplete="off" enterkeyhint="search" maxlength="140" aria-label="输入检索词，多个词用空格分隔" placeholder="输入检索词、机构或编号，多个词用空格分隔"><button id="clear" type="button" aria-label="清空检索词" hidden><svg class="ico"><use href="#i-close"/></svg></button><button class="go" type="submit">检索</button></form>
+<div class="demos" id="examples" aria-label="示例检索词"></div>
+</div>
+</div>
+<div class="wrap grid">
+<aside>
+<div class="box menu"><div class="asidehead"><h2>选择数据库</h2><button id="reset" type="button">重置</button></div>
+<nav id="dbs" aria-label="选择数据库"></nav><p class="hint" id="countNote"></p></div>
+<div class="box distribution" id="dist" hidden></div>
+</aside>
+<section id="panel" aria-labelledby="resultsTitle">
+<div id="subsets"></div>
+<div id="context"></div>
+<div class="toolbar">
+<h2 id="resultsTitle" aria-live="polite">正在读取公开索引…</h2>
+<div class="actions">
+<select id="sort" aria-label="结果排序"><option value="">综合排序</option><option value="desc">年份由新到旧</option><option value="asc">年份由旧到新</option><option value="id">按库及编号</option></select>
+<button id="share" title="复制当前检索链接" aria-label="复制当前检索链接"><svg class="ico"><use href="#i-link"/></svg><span>复制链接</span></button>
+<button id="export" title="导出全部命中项为 CSV" aria-label="导出全部命中项为 CSV"><svg class="ico"><use href="#i-download"/></svg><span>导出 CSV</span></button>
+</div>
+</div>
+<div id="filters"></div>
+<div id="status"></div>
+<div id="list" class="box" tabindex="-1"></div>
+<nav id="pages" aria-label="结果翻页"></nav>
+</section>
+</div>
+</main>
+<footer><div class="wrap"><span>© 2026 杜思娴 · 社会医学与卫生事业管理</span><button id="credits">数据来源与引用 <svg class="ico"><use href="#i-ext"/></svg></button></div></footer>
+<dialog id="dialog" aria-labelledby="modalTitle"><div class="modalBar"><span id="modalTag"></span><button id="close" aria-label="关闭"><svg class="ico"><use href="#i-close"/></svg></button></div><div id="detail"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<noscript>请开启 JavaScript 以检索这五个公开数据库。</noscript>
+<script src="index-data.js"></script>
+<script src="catalog.js"></script>
+<script src="search.js"></script>
+</body>
+</html>
