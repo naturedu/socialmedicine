@@ -12,6 +12,24 @@
 @media(max-width:375px){.brand{font-size:14px}.head{gap:6px}.action{font-size:12px;padding:7px}.action svg{display:none}.timeline .sub{flex-wrap:wrap;font-size:11px}.eyebrow{font-size:12px}#tabs button{font-size:14px}.pager{font-size:11px}.stats span{font-size:11px}h1{font-size:36px}.barline.school,.barline.pair{grid-template-columns:133px 1fr 24px 9px}.compare .row small{display:block}.gridtools label{font-size:13px}.focus,.detail{padding:16px}.timelinefoot{gap:3px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media print{.head nav,.head .action,.export,.pager,.filters,.plain,footer{display:none}.wrap{width:100%}body{font-size:10pt;print-color-adjust:exact}.hero{padding:24px 0}aside{position:static}.tablebox{max-height:none;overflow:visible}.rank,.card{break-inside:avoid}#method{margin:22px 0}.gridtools .search{display:none}}
+
+.direct-title{margin:0 0 23px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.direct-title h1{font-family:var(--serif);margin:0 0 6px;font-size:clamp(23px,3vw,32px);letter-spacing:.025em}
+.direct-title a{white-space:nowrap;font-size:14px;color:var(--green)}
+.direct-title span{font-size:13px;color:var(--muted)}
+.direct #explore{scroll-margin-top:10px}
+.direct .search{height:42px;min-width:230px;background:#f7fbf8;border-color:#81ac9f}
+.direct .search input{width:100%;font-size:16px}
+.direct .tools{gap:12px}
+.direct .filters{flex:1;justify-content:flex-end}
+.direct .filters select{height:42px}
+.direct .exampleButtons{display:flex;align-items:center;column-gap:8px;row-gap:6px;flex-wrap:wrap;margin-top:12px;font-size:13px;color:var(--muted)}
+.direct .exampleButtons button{padding:3px 9px;border-radius:5px;background:#ebf4ed;color:var(--green)}
+.direct .exampleButtons button:hover{background:#dcece1}
+.direct .barline{min-height:43px}
+.direct .titleNote{margin-bottom:11px}
+@media(max-width:1050px){.direct .tools{align-items:flex-start;flex-direction:column}.direct .filters{width:100%}.direct .search{flex:1;min-width:0}}
+@media(max-width:590px){.direct .tabline{margin-bottom:17px}.direct .export{position:static;display:block;margin:5px 0 0 auto;font-size:13px}.direct .tabline{border-bottom:0;gap:5px}.direct #tabs{border-bottom:1px solid #cedbd3}.direct-title{margin-bottom:16px;align-items:baseline;flex-wrap:wrap;gap:2px}.direct-title span{font-size:12px}.direct-title a{font-size:12px}.direct .filters{display:flex;flex-direction:column-reverse;align-items:stretch}.direct .filters .search{flex:auto;width:100%;height:44px}.direct .filters select{height:35px;max-width:100%;width:auto;align-self:flex-start}.direct .tools h2{display:none}.direct .exampleButtons{font-size:12px;gap:5px}.direct .exampleButtons button{padding:4px 8px}.direct .gridtools .search{flex:1 0 100%}}
 </style></head>
 <body>
 <header><div class="wrap head">
@@ -24,7 +42,7 @@
 <div class="intro">
 <div class="eyebrow"><i></i>社会医学与卫生事业管理</div>
 <h1>博士论文图谱</h1>
-<p class="lead">从题名看研究议题如何变化，找出常被一起讨论的人群、医疗服务与政策。</p>
+<p class="lead">从题名看研究议题如何变化，找出常被一起讨论的人群、医疗服务与政策。<a style="color:#105649;font-weight:600;white-space:nowrap" href="?view=search#explore">进入检索 ↗</a></p>
 <div class="stats">
 <div><b>870</b><span>博士论文题录</span></div><div><b>21</b><span>授予单位原名</span></div><div><b id="termN">89</b><span>公开题名词</span></div>
 </div>
@@ -37,6 +55,7 @@
 </div>
 </section>
 <section id="explore">
+<div id="directTitle" class="direct-title" hidden><div><h1>社医数据库 05 · 博士论文检索</h1><span>870 条题录的汇总统计　·　不展示个人信息</span></div><a href="#top">年度总览 ↑</a></div>
 <div class="tabline"><div id="tabs" aria-label="分析维度">
 <button data-tab="terms" aria-pressed="true">题名主题词</button>
 <button data-tab="schools" aria-pressed="false">授予机构</button>
@@ -49,7 +68,7 @@
 <select aria-label="选择类别" id="category"></select>
 <label class="search"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="8.2" cy="8.2" r="6"/><path d="m13 13 5 5"/></svg><input type="search" id="search" placeholder="查找题名词" aria-label="查找题名词"></label>
 </div></div>
-<div class="sub titleNote" id="rankNote"></div>
+<div class="exampleButtons" id="exampleButtons" hidden></div><div class="sub titleNote" id="rankNote"></div>
 <div id="ranking"></div>
 <div class="row pager"><span id="range" role="status"></span><div><button id="prev" aria-label="上一页">←</button><span id="pages"></span><button id="next" aria-label="下一页">→</button></div></div>
 </section>
@@ -71,6 +90,7 @@
 </main>
 <footer><div class="wrap row"><span>社会医学与卫生事业管理 · 博士论文题录汇总</span><a href="#top">返回顶部 ↑</a></div></footer>
 <script type="application/json" id="data">{"years":[[2003,8],[2004,10],[2005,12],[2006,19],[2007,38],[2008,56],[2009,52],[2010,62],[2011,69],[2012,60],[2013,67],[2014,63],[2015,48],[2016,31],[2017,41],[2018,36],[2019,29],[2020,36],[2021,36],[2022,29],[2023,19],[2024,28],[2025,20]],"schools":[["华中科技大学",280],["山东大学",170],["复旦大学",86],["吉林大学",66],["第三军医大学",63],["中南大学",45],["武汉大学",35],["浙江大学",27],["第二军医大学",22],["第四军医大学",18],["四川大学",14],["其他 6 个单位名称",13],["中国人民解放军海军军医大学",9],["南京大学",9],["哈尔滨医科大学",8],["中国人民解放军陆军军医大学",5]],"terms":[["农村","人群与地区",116,84,32],["影响因素","方法与视角",80,44,36],["卫生服务","服务与机构",69,54,15],["社区","人群与地区",54,43,11],["患者","人群与地区",50,24,26],["公立医院","服务与机构",47,33,14],["居民","人群与地区",43,24,19],["绩效","保障与政策",40,29,11],["政策","保障与政策",40,null,null],["老年","人群与地区",39,14,25],["公共卫生","服务与机构",34,21,13],["药物","保障与政策",33,25,8],["干预","健康与疾病",32,19,13],["医疗服务","服务与机构",31,22,9],["城市","人群与地区",30,24,6],["实证研究","方法与视角",28,null,null],["老年人","人群与地区",26,8,18],["基层","服务与机构",26,11,15],["学生","人群与地区",25,15,10],["医疗保险","保障与政策",25,null,null],["社区卫生","服务与机构",23,null,null],["合作医疗","保障与政策",23,null,null],["农村合作医疗","保障与政策",23,null,null],["费用","保障与政策",23,16,7],["新型农村合作医疗","保障与政策",22,null,null],["指标体系","方法与视角",22,null,null],["医生","人群与地区",21,7,14],["社区卫生服务","服务与机构",21,null,null],["住院","服务与机构",21,12,9],["心理","健康与疾病",20,10,10],["绩效评价","方法与视角",19,null,null],["医疗机构","服务与机构",18,null,null],["公平性","保障与政策",18,null,null],["医疗卫生","服务与机构",17,9,8],["基本药物","保障与政策",16,null,null],["效率","保障与政策",16,9,7],["评价指标","方法与视角",16,null,null],["资源配置","服务与机构",15,10,5],["人口","人群与地区",14,null,null],["医保","保障与政策",14,6,8],["家庭","人群与地区",13,5,8],["服务利用","服务与机构",13,null,null],["支付","保障与政策",13,6,7],["补偿","保障与政策",13,null,null],["糖尿病","健康与疾病",13,8,5],["儿童","人群与地区",12,6,6],["基本公共卫生","服务与机构",12,null,null],["卫生机构","服务与机构",12,null,null],["预防","健康与疾病",12,null,null],["乡镇卫生院","服务与机构",11,null,null],["药品","保障与政策",11,null,null],["大学生","人群与地区",10,null,null],["高血压","健康与疾病",10,null,null],["农村老年","人群与地区",9,null,null],["护士","人群与地区",9,null,null],["基本医疗保险","保障与政策",9,null,null],["心理健康","健康与疾病",9,null,null],["慢性病","健康与疾病",9,null,null],["健康状况","健康与疾病",9,null,null],["抑郁","健康与疾病",9,null,null],["结核病","健康与疾病",9,null,null],["艾滋病","健康与疾病",9,null,null],["纵向","方法与视角",9,null,null],["经济学评价","方法与视角",9,null,null],["卫生资源","服务与机构",8,null,null],["养老","服务与机构",8,null,null],["医学生","人群与地区",7,null,null],["医务人员","人群与地区",7,null,null],["家庭医生","服务与机构",7,null,null],["门诊","服务与机构",7,null,null],["就医","服务与机构",7,null,null],["卫生人力","服务与机构",7,null,null],["医疗费用","保障与政策",7,null,null],["满意度","保障与政策",7,null,null],["生命质量","健康与疾病",7,null,null],["健康素养","健康与疾病",7,null,null],["女性","人群与地区",6,null,null],["医护人员","人群与地区",6,null,null],["医疗质量","服务与机构",6,null,null],["新农合","保障与政策",6,null,null],["医疗保障","保障与政策",6,null,null],["经济负担","保障与政策",6,null,null],["可及性","保障与政策",6,null,null],["老龄化","人群与地区",5,null,null],["医疗救助","保障与政策",5,null,null],["健康相关","健康与疾病",5,null,null],["疾病负担","健康与疾病",5,null,null],["传染病","健康与疾病",5,null,null],["系统动力学","方法与视角",5,null,null]],"pairs":[["卫生服务","社区",25],["农村","合作医疗",23],["卫生服务","社区卫生",21],["卫生服务","公共卫生",19],["指标体系","评价指标",16],["农村","居民",15],["农村","卫生服务",14],["社区","城市",13],["农村","老年",11],["卫生服务","基本公共卫生",11],["农村","影响因素",10],["影响因素","居民",10],["基层","卫生机构",10],["农村","老年人",9],["患者","住院",9],["基层","医疗卫生",9],["医疗卫生","卫生机构",9],["农村","政策",8],["卫生服务","城市",8],["绩效","公共卫生",8],["老年人","农村老年",8],["农村","公共卫生",7],["农村","住院",7],["影响因素","患者",7],["影响因素","学生",7],["影响因素","效率",7],["卫生服务","居民",7],["社区","老年",7],["干预","学生",7],["城市","社区卫生",7],["医生","家庭",7],["农村","患者",6],["农村","医疗服务",6],["农村","实证研究",6],["影响因素","老年",6],["卫生服务","绩效",6],["公立医院","绩效",6],["政策","药物",6],["城市","社区卫生服务",6],["费用","住院",6],["农村","服务利用",5],["农村","补偿",5],["影响因素","社区",5],["卫生服务","公平性",5],["卫生服务","服务利用",5],["社区","老年人",5],["患者","老年",5],["绩效","指标体系",5],["药物","干预",5],["资源配置","卫生资源",5]],"cross":[["华中科技大学","农村",35],["华中科技大学","影响因素",15],["华中科技大学","卫生服务",35],["华中科技大学","社区",22],["华中科技大学","患者",14],["华中科技大学","公立医院",29],["华中科技大学","居民",11],["华中科技大学","绩效",23],["华中科技大学","政策",8],["华中科技大学","公共卫生",21],["华中科技大学","药物",16],["华中科技大学","干预",12],["华中科技大学","医疗服务",20],["华中科技大学","城市",11],["华中科技大学","实证研究",5],["华中科技大学","基层",10],["华中科技大学","学生",6],["华中科技大学","医疗保险",10],["华中科技大学","社区卫生",14],["华中科技大学","指标体系",7],["华中科技大学","医生",7],["华中科技大学","社区卫生服务",13],["华中科技大学","住院",7],["华中科技大学","心理",5],["华中科技大学","绩效评价",13],["华中科技大学","医疗机构",7],["华中科技大学","医疗卫生",8],["华中科技大学","基本药物",9],["华中科技大学","效率",6],["华中科技大学","评价指标",7],["华中科技大学","医保",6],["华中科技大学","卫生机构",7],["华中科技大学","药品",5],["山东大学","农村",47],["山东大学","影响因素",19],["山东大学","卫生服务",10],["山东大学","社区",9],["山东大学","患者",12],["山东大学","公立医院",8],["山东大学","居民",14],["山东大学","政策",13],["山东大学","老年",20],["山东大学","公共卫生",6],["山东大学","药物",6],["山东大学","干预",6],["山东大学","医疗服务",8],["山东大学","城市",5],["山东大学","实证研究",6],["山东大学","老年人",14],["山东大学","基层",7],["山东大学","医疗保险",6],["山东大学","合作医疗",9],["山东大学","农村合作医疗",9],["山东大学","费用",9],["山东大学","新型农村合作医疗",9],["山东大学","医生",8],["山东大学","医疗机构",5],["山东大学","公平性",5],["山东大学","效率",6],["山东大学","人口",5],["山东大学","家庭",6],["山东大学","支付",5],["山东大学","糖尿病",6],["山东大学","高血压",5],["复旦大学","农村",13],["复旦大学","卫生服务",9],["复旦大学","社区",9],["复旦大学","政策",9],["复旦大学","实证研究",5],["复旦大学","合作医疗",9],["复旦大学","农村合作医疗",9],["复旦大学","新型农村合作医疗",8],["吉林大学","农村",5],["吉林大学","影响因素",19],["吉林大学","社区",6],["吉林大学","患者",10],["吉林大学","城市",6],["吉林大学","学生",7],["中南大学","农村",6],["中南大学","影响因素",5],["中南大学","居民",6]]}</script><script>'use strict';
+const direct=new URLSearchParams(location.search).get('view')==='search';
 const $=id=>document.getElementById(id), D=JSON.parse($('data').textContent), total=870;
 const pct=(n,t=total)=>(100*n/t).toFixed(1)+'%', esc=s=>String(s).replace(/[<>&"']/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&#39;'}[c]));
 const words=new Map(D.terms.map(t=>[t[0],t])), schools=new Map(D.schools), pairs=D.pairs.map(([a,b,n])=>[a+' ＋ '+b,n,a,b]), features=['农村','卫生服务','社区','公立医院','老年','公共卫生','老年人','基层'];
@@ -161,10 +181,17 @@ function choose(kind,value){
  if(kind==='cross'){openTable('cross',value);return}
  tab=kind;active=value||({terms:'老年人',schools:D.schools[0][0],pairs:pairs[0][0]})[kind];
  $('search').value='';$('category').hidden=kind!=='terms';
- $('category').selectedIndex=value&&!features.includes(value)?1:0;
+ const allTerms=direct||Boolean(value&&!features.includes(value));
+ $('category').selectedIndex=allTerms?1:0;
  $('search').placeholder=kind==='terms'?'搜索全部题名词':kind==='pairs'?'输入一个或两个词':'搜索机构原名';
+ if(direct){
+   $('search').placeholder={terms:'搜索 89 个题名词',schools:'搜索学位授予单位',pairs:'输入两个词，用空格分开'}[kind];
+   const demos={terms:['老年','公立医院','医保','农村'],schools:['华中科技大学','山东大学','复旦大学'],pairs:['农村 老年','公立医院 绩效','社区 卫生服务']};
+   $('exampleButtons').hidden=false;
+   $('exampleButtons').innerHTML='<span>试试</span>'+demos[kind].map(w=>'<button>'+w+'</button>').join('');
+ }
  $('search').setAttribute('aria-label',$('search').placeholder);
- const list=kind==='terms'?(value&&!features.includes(value)?D.terms:D.terms.filter(r=>features.includes(r[0]))):kind==='schools'?D.schools:pairs;
+ const list=kind==='terms'?(allTerms?D.terms:D.terms.filter(r=>features.includes(r[0]))):kind==='schools'?D.schools:pairs;
  page=Math.floor(Math.max(0,list.findIndex(r=>r[0]===active))/per);
  displayTab();renderRank();
 }
@@ -208,5 +235,12 @@ $('export').onclick=()=>{
  const url=URL.createObjectURL(new Blob(['\ufeff'+lines],{type:'text/csv;charset=utf-8'})),a=document.createElement('a');
  a.href=url;a.download='博士论文_'+title+'_'+records.length+'行.csv';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),3000);
 };
-choose('terms');
+if(direct){
+  document.body.classList.add('direct');
+  $('directTitle').hidden=false;
+  $('exampleButtons').onclick=e=>{if(e.target.tagName==='BUTTON'){$('search').value=e.target.textContent;page=0;renderRank()}};
+  document.title='社医数据库05｜博士论文图谱检索';
+  window.addEventListener('load',()=>{if(!location.hash||location.hash==='#explore')$('explore').scrollIntoView({block:'start',behavior:'instant'})},{once:true});
+}
+choose('terms',direct?'农村':undefined);
 </script></body></html>

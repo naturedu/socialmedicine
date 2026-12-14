@@ -1,6 +1,6 @@
 # 社会医学与卫生事业管理博士论文图谱
 
-[打开交互图谱](https://naturedu.github.io/socialmedicine/dissertations/) · [阅读公众号图文](https://naturedu.github.io/socialmedicine/dissertations/wechat.html) · [下载一页图解](brief.pdf) · [高清图片](brief.png) · [SQLite 汇总库](summary.sqlite)
+[直接检索](https://naturedu.github.io/socialmedicine/dissertations/?view=search#explore) · [打开交互图谱](https://naturedu.github.io/socialmedicine/dissertations/) · [阅读公众号图文](https://naturedu.github.io/socialmedicine/dissertations/wechat.html) · [下载一页图解](brief.pdf) · [高清图片](brief.png) · [SQLite 汇总库](summary.sqlite)
 
 例如，在题名词里搜“老年”，可以比较“老年”“老年人”和“农村老年”。切换到词语共现，输入“农村 老年”，可查看不要求两个词相邻的统计。数据表支持排序、搜索和按当前筛选结果导出 CSV。
 
@@ -45,4 +45,4 @@ ORDER BY 后期百分比 DESC, term;
 
 Du, Sixian. (2026). *社医数据库05｜中国社会医学与卫生事业管理博士论文题录图谱与匿名汇总数据（2003—2025）* (v1.0.0) [Data set]. Zenodo. [10.5281/zenodo.25190260](https://doi.org/10.5281/zenodo.25190260)
 
-本版图谱和汇总数据按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可发布。许可范围不涉及未收录的论文原文或原始题录。解压后打开 index.html 即可离线查看图表。扫码、链接跳转及访问 Zenodo 时需要联网。
+本版图谱和汇总数据按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可发布。许可范围不涉及未收录的论文原文或原始题录。Zenodo v1.0.0 为原始归档，本站更新了公众号图文和一页图解中的扫码入口，汇总统计与该归档一致。解压后打开 index.html 即可离线查看图表。扫码、链接跳转及访问 Zenodo 时需要联网。
