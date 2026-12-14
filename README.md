@@ -5,6 +5,12 @@
 2026-12-12 更新。网站、主技能和安装包统一使用中文显示名，保留 socialmedicineskills 安装目录和旧链接。新增项目与导师查询页，和以往的主题汇总分开展示。仅公开检索必要的字段，不发布个人申请书、私人联络信息、未发表选题和本地工作文件。各库的来源、范围与状态见 [数据说明](data/explorer/README.md)。旧版汇总说明记录历史版本。
 
 
+## 社会医学与卫生事业管理博士论文图谱
+
+[探索交互图表](https://naturedu.github.io/socialmedicine/dissertations/) · [图文解读](https://naturedu.github.io/socialmedicine/dissertations/wechat.html) · [一页图解](dissertations/brief.pdf) · [汇总数据库与口径](dissertations/)
+
+2026 年 12 月 13 日检索的 870 条专业题录中，869 条有明确学位年度，覆盖 2003—2025 年。图谱可按题名词、共现组合和授予单位查看汇总，并导出当前表格。公开文件仅包含统计结果，不提供逐篇题录或论文全文。
+
 ## CDRIP2026 政策文本数据库
 
 [独立介绍页](https://naturedu.github.io/socialmedicine/cdrip2026.html) · [试点地图](https://naturedu.github.io/socialmedicine/cdrip2026.html#map) · [引用](https://naturedu.github.io/socialmedicine/cdrip2026.html#citation)
