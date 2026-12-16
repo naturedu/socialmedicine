@@ -1,0 +1,968 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>社会医学与卫生事业管理研究方法图谱 · 思娴 社医卫管科研助手</title><link rel="stylesheet" href="../../guide.css"></head><body><header><a class="back" href="../../index.html#methods">← 方法工作台</a><a href="../../skills-hub.html">技能中心</a><a href="../../database-skills.html">🌱 数据库</a><a href="../../guides/method-map.html">🧭 逻辑地图</a><a href="../../skills/references/method-atlas.md" download>下载 Markdown</a></header><main><aside aria-label="章节目录"><div class="toc">
+<ul>
+<li><a href="#_2">从研究问题进入</a></li>
+<li><a href="#_3">按编号找正文和出处</a></li>
+<li><a href="#a-16">A 研究设计与调查（16 条）</a></li>
+<li><a href="#b-30">B 统计模型与测量（30 条）</a></li>
+<li><a href="#c-10">C 卫生经济与管理（10 条）</a></li>
+<li><a href="#d-19">D 因果设计与效应估计（19 条）</a></li>
+<li><a href="#e-10">E 数据分析与预测（10 条）</a></li>
+<li><a href="#f-12">F 理论框架与实施科学（12 条）</a></li>
+<li><a href="#g-11">G 定性、组态与结构模型（11 条）</a></li>
+<li><a href="#h-5">H 证据综合（5 条）</a></li>
+<li><a href="#i-6">I 模拟与决策（6 条）</a></li>
+<li><a href="#j-ai-4">J 政策文本与 AI 评价（4 条）</a></li>
+<li><a href="#aj">延伸阅读（不占 A–J 编号）</a></li>
+</ul>
+</div>
+</aside><article><h1 id="_1">社会医学与卫生事业管理研究方法图谱</h1>
+<p>依据杜思娴《社会医学与卫生事业管理研究方法图谱》2026 年 12 月版。保留原图的 10 个专题、123 个编号和图名。检索词、选用提示和下表的判断条件用于帮助选型。四项延伸阅读单列。</p>
+<p><a href="../../method-atlas.html">打开可检索的图谱</a></p>
+<h2 id="_2">从研究问题进入</h2>
+<table>
+<thead>
+<tr>
+<th>分析目标</th>
+<th>图中问题</th>
+<th>候选编号</th>
+<th>先判断什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>描述性分析</td>
+<td>哪些人常去社区门诊？</td>
+<td>A1、A9</td>
+<td>先确定居民分母、就诊频次和调查期。复杂抽样调查再按设计加权。</td>
+</tr>
+<tr>
+<td>相关性分析</td>
+<td>距离与就诊次数有何关联？</td>
+<td>B7、B19</td>
+<td>次数可用计数回归。若有重复或聚类记录且关心人群平均关联，可用相应均值模型的 GEE。</td>
+</tr>
+<tr>
+<td>因果推断</td>
+<td>开设夜诊能增加就诊量吗？</td>
+<td>D6、D7</td>
+<td>先区分全天净增与日间就诊转移。有合适对照和前后观测可评估 DID，有足够多期数据可评估 ITS。核对实施时间、同期变化和识别假设。分批实施再看 D15。</td>
+</tr>
+<tr>
+<td>预测分析</td>
+<td>下月需要准备多少号源？</td>
+<td>E9、E8</td>
+<td>按预测时点可得信息滚动验证，比较预测误差与区间覆盖。若历史挂号量受供给限制，需区分已服务量与潜在需求。</td>
+</tr>
+</tbody>
+</table>
+<p>四个问题展示方法之间的关系。实际应用按<a href="../method-map.html">研究目标与数据</a>选型，理论、定性、证据综合和决策分析保留各自用途。</p>
+<h2 id="_3">按编号找正文和出处</h2>
+<p>在仓库的 <code>skills/</code> 或安装后的技能根目录运行 <code>py -3 -X utf8 scripts/method_lookup.py F1 F11 F12</code>，也可用 <code>F1–F12</code>、<code>计数回归</code> 或图中问题查询。处理其他自然语言提问时，先提取研究目的和数据结构，再查下表。检索词包含相关概念，不能一律当作同义词。</p>
+<ul>
+<li><a href="../methods-89.html">方法手册</a>按三级标题中的完整编号查找。A8、G1、G4 优先用<a href="clinical-methods.html">方法扩展</a>的修订版。扩展同时收录 A11–A16、B19–B30、C9–C10、D17–D19、E9–E10、G5–G11。</li>
+<li><a href="../standardized-patient-skill.html">A10 标准化病人</a>与<a href="../implementation-science-skill.html">F12 实施科学研究设计</a>有独立全文、空白字段字典和教学代码。F11 的框架选用见<a href="../implementation-equity-skill.html">实施与公平</a>。</li>
+<li><a href="../../data/method-guide.json">方法摘要</a>查 <code>quick</code>，用 <code>id</code> 关联<a href="../../data/methods.json">方法正文</a>。<a href="method-authorities.html">参考来源</a>按二级标题找编号。机读时用 <a href="../../data/method-authorities.json">method-authorities.json</a> 中的 <code>methods[id]</code> 关联同文件的 <code>sources</code>，保留核验范围。早期网页地址和条目内的简写键仅作历史线索。</li>
+</ul>
+<h2 id="a-16">A 研究设计与调查（16 条）</h2>
+<table>
+<thead>
+<tr>
+<th>编号</th>
+<th>图中名称</th>
+<th>检索词</th>
+<th>选用提示</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A1</td>
+<td>横断面研究</td>
+<td>现况调查、横截面研究、cross-sectional</td>
+<td>谁在使用社区门诊？确定调查时点、目标人群与分母。</td>
+</tr>
+<tr>
+<td>A2</td>
+<td>病例对照研究</td>
+<td>case-control、病例对照</td>
+<td>从同一来源人群选病例与对照，比较既往暴露。</td>
+</tr>
+<tr>
+<td>A3</td>
+<td>队列研究</td>
+<td>cohort、随访研究</td>
+<td>按暴露随访新发结局，统一起点、人时与失访口径。</td>
+</tr>
+<tr>
+<td>A4</td>
+<td>随机对照试验 RCT</td>
+<td>随机试验、整群随机、randomized controlled trial</td>
+<td>能否随机分配服务？区分分配单位、观察单位和分析人群。</td>
+</tr>
+<tr>
+<td>A5</td>
+<td>准实验设计</td>
+<td>自然实验、quasi-experiment</td>
+<td>分配由政策决定时，先查实施日期、资格阈值和可比对照。</td>
+</tr>
+<tr>
+<td>A6</td>
+<td>生态学研究</td>
+<td>群体研究、ecological study</td>
+<td>比较地区层面暴露与结局，结论限于相应层级。</td>
+</tr>
+<tr>
+<td>A7</td>
+<td>混合方法研究</td>
+<td>定性定量整合、mixed methods</td>
+<td>访谈能否解释利用率差异？说明抽样衔接及如何整合冲突证据。</td>
+</tr>
+<tr>
+<td>A8</td>
+<td>德尔菲法 Delphi</td>
+<td>德尔斐法、专家咨询、专家共识</td>
+<td>怎样确定指标共识？预设反馈、停止标准，并保留少数意见。</td>
+</tr>
+<tr>
+<td>A9</td>
+<td>复杂抽样与调查权重</td>
+<td>调查加权、分层整群抽样、PSU、survey weights</td>
+<td>样本怎样代表目标总体？确认各波次的分层、整群和权重。</td>
+</tr>
+<tr>
+<td>A10</td>
+<td>标准化病人 SP / USP</td>
+<td>模拟病人、标准化患者、未预先告知标准化病人、SP/USP、standardized patient</td>
+<td>相同情境下服务质量有何差异？核对伦理安排、剧本一致性和识别记录。</td>
+</tr>
+<tr>
+<td>A11</td>
+<td>病例交叉设计</td>
+<td>个案交叉、case-crossover</td>
+<td>短时暴露与急性事件有关吗？同一人比较危险窗与参照窗。</td>
+</tr>
+<tr>
+<td>A12</td>
+<td>自身对照病例系列 SCCS</td>
+<td>self-controlled case series</td>
+<td>按同一人不同观察期的风险人时比较事件率，检查事件是否改变后续暴露。</td>
+</tr>
+<tr>
+<td>A13</td>
+<td>嵌套病例对照与病例队列</td>
+<td>巢式病例对照、nested case-control、case-cohort</td>
+<td>队列内测量成本高时，区分风险集抽样和基线子队列抽样。</td>
+</tr>
+<tr>
+<td>A14</td>
+<td>非劣效性与等效性试验</td>
+<td>非劣性、等效试验、noninferiority、equivalence</td>
+<td>预先论证界值，再按单侧或双侧目标解释效应区间。</td>
+</tr>
+<tr>
+<td>A15</td>
+<td>阶梯楔形整群随机试验</td>
+<td>阶梯楔形、stepped wedge、SW-CRT</td>
+<td>能否随机决定机构切换时间？考虑日历趋势及机构内相关。</td>
+</tr>
+<tr>
+<td>A16</td>
+<td>诊断准确性研究</td>
+<td>敏感度、灵敏度、特异度、似然比、诊断试验</td>
+<td>核对目标人群、参考标准、阈值、盲法和未定结果。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="b-30">B 统计模型与测量（30 条）</h2>
+<table>
+<thead>
+<tr>
+<th>编号</th>
+<th>图中名称</th>
+<th>检索词</th>
+<th>选用提示</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B1</td>
+<td>描述统计与正态性检验</td>
+<td>描述性统计、分布、正态检验</td>
+<td>先查看分布、异常值和缺失，再选集中与离散指标。</td>
+</tr>
+<tr>
+<td>B2</td>
+<td>t 检验与方差分析</td>
+<td>均值比较、t-test、Welch、ANOVA</td>
+<td>均值相差多少？先区分配对和独立样本，检查方差结构。</td>
+</tr>
+<tr>
+<td>B3</td>
+<td>卡方检验与非参数检验</td>
+<td>χ²、卡方、秩和、非参数检验</td>
+<td>比较分类或等级结局，核对配对关系和期望频数。</td>
+</tr>
+<tr>
+<td>B4</td>
+<td>相关与简单线性回归</td>
+<td>Pearson、Spearman、OLS</td>
+<td>两指标如何共同变化？先看散点图、关系形态和极端值。</td>
+</tr>
+<tr>
+<td>B5</td>
+<td>二元 Logistic 回归</td>
+<td>二分类、二项逻辑回归、logit</td>
+<td>是否就诊？明确事件和参照组，区分优势比和绝对概率。</td>
+</tr>
+<tr>
+<td>B6</td>
+<td>有序与多项 Logistic 回归</td>
+<td>有序分类、多分类、ordinal logit、multinomial logit</td>
+<td>满意度等级有序，机构类型通常无序。按类别含义选模型。</td>
+</tr>
+<tr>
+<td>B7</td>
+<td>Poisson 与负二项回归</td>
+<td>计数回归、泊松回归、负二项、count regression</td>
+<td>就诊次数与距离有何关联？核对观察时长、零值和过度离散。</td>
+</tr>
+<tr>
+<td>B8</td>
+<td>生存分析 KM / Cox</td>
+<td>Kaplan–Meier、比例风险、时间至事件、survival analysis</td>
+<td>从何时算起到首次事件？界定删失，检查比例风险及竞争事件。</td>
+</tr>
+<tr>
+<td>B9</td>
+<td>重复测量与混合效应模型</td>
+<td>混合模型、随机效应、多水平、多层模型</td>
+<td>人内或院内测量存在相关时，明确层级、随机截距和斜率。</td>
+</tr>
+<tr>
+<td>B10</td>
+<td>主成分分析与因子分析</td>
+<td>PCA、EFA、降维、探索性因子分析</td>
+<td>压缩指标还是研究潜在维度？分别考虑方差保留或测量结构。</td>
+</tr>
+<tr>
+<td>B11</td>
+<td>一致性评价 Kappa / ICC</td>
+<td>评分一致性、组内相关系数、κ</td>
+<td>评价者打分一致吗？按量尺和评分设计选择指标及区间。</td>
+</tr>
+<tr>
+<td>B12</td>
+<td>竞争风险与累积发生率</td>
+<td>CIF、Fine–Gray、竞争事件</td>
+<td>死亡阻止再入院时，区分累积发生概率与原因别风险。</td>
+</tr>
+<tr>
+<td>B13</td>
+<td>广义线性模型 GLM</td>
+<td>generalized linear model、链接函数</td>
+<td>根据结局取值和均值方差关系选分布与链接函数。</td>
+</tr>
+<tr>
+<td>B14</td>
+<td>费用两部模型</td>
+<td>两部分模型、two-part model、医疗费用</td>
+<td>费用有大量零值时，分别估计发生概率与正费用均值，再合成总体均值。</td>
+</tr>
+<tr>
+<td>B15</td>
+<td>面板模型 FE / RE / CRE</td>
+<td>固定效应、随机效应、相关随机效应、面板数据</td>
+<td>区分单位内和单位间变化，核对个体效应与协变量的关系。</td>
+</tr>
+<tr>
+<td>B16</td>
+<td>分位数回归</td>
+<td>分位点回归、quantile regression</td>
+<td>费用分布的中位和高分位关联相同吗？说明目标分位点。</td>
+</tr>
+<tr>
+<td>B17</td>
+<td>零膨胀与 Hurdle 模型</td>
+<td>零膨胀模型、门槛计数模型、ZIP、ZINB</td>
+<td>零值来自不同过程吗？结合就医机制判断零值和正计数如何产生。</td>
+</tr>
+<tr>
+<td>B18</td>
+<td>空间计量与溢出</td>
+<td>空间相关、空间权重、空间溢出</td>
+<td>地区间依赖如何描述？检查邻接定义和权重敏感性。因果溢出另看 D19。</td>
+</tr>
+<tr>
+<td>B19</td>
+<td>广义估计方程 GEE</td>
+<td>总体平均、边际模型、generalized estimating equations</td>
+<td>对重复或聚类就诊记录估计人群平均关联，明确独立簇与相关结构。</td>
+</tr>
+<tr>
+<td>B20</td>
+<td>回归样条与广义可加模型</td>
+<td>限制性立方样条、RCS、GAM、非线性</td>
+<td>连续暴露与结局的曲线怎样？报告平滑设定和边缘数据支持。</td>
+</tr>
+<tr>
+<td>B21</td>
+<td>Bland–Altman 一致性分析</td>
+<td>一致性界限、LoA、Bland-Altman</td>
+<td>两种连续测量能否互换？将差值及一致性界限与预定容许范围比较。</td>
+</tr>
+<tr>
+<td>B22</td>
+<td>项目反应理论与 Rasch 模型</td>
+<td>IRT、项目反应、拉施模型</td>
+<td>量表各条目在哪些能力水平提供信息？检查维度及组间差异。</td>
+</tr>
+<tr>
+<td>B23</td>
+<td>年龄–时期–队列分析 APC</td>
+<td>年龄时期队列、age-period-cohort</td>
+<td>三种时间刻度线性相关，解释分量前说明识别约束。</td>
+</tr>
+<tr>
+<td>B24</td>
+<td>Joinpoint 趋势分析</td>
+<td>转折点回归、分段年变化率、AAPC</td>
+<td>趋势何时转折？统一各年分母与标化口径，区分趋势探索和政策评价。</td>
+</tr>
+<tr>
+<td>B25</td>
+<td>寿命表与健康预期寿命</td>
+<td>健康寿命、Sullivan、生命表</td>
+<td>将年龄别死亡与健康状态分布对应，明确健康定义和参考时期。</td>
+</tr>
+<tr>
+<td>B26</td>
+<td>纵向与生存结局联合模型</td>
+<td>联合建模、joint model</td>
+<td>随访指标轨迹与事件风险如何联系？对齐纵向测量和事件时钟。</td>
+</tr>
+<tr>
+<td>B27</td>
+<td>复发事件分析</td>
+<td>重复事件、反复住院、recurrent events</td>
+<td>多次事件保留顺序、风险间隔和终止事件信息。</td>
+</tr>
+<tr>
+<td>B28</td>
+<td>限制平均生存时间 RMST</td>
+<td>受限平均生存时间、restricted mean survival time</td>
+<td>给定共同随访期限，两组平均生存时间相差多久？</td>
+</tr>
+<tr>
+<td>B29</td>
+<td>统计过程控制 SPC</td>
+<td>控制图、质量控制、过程监测</td>
+<td>等待时间等过程指标是否异常？确认基线是否稳定和分母是否变化。</td>
+</tr>
+<tr>
+<td>B30</td>
+<td>机构风险调整与绩效漏斗图</td>
+<td>机构比较、病例组合、风险校正、funnel plot</td>
+<td>合并考虑患者基线风险和机构样本量，避免把波动当成排名。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="c-10">C 卫生经济与管理（10 条）</h2>
+<table>
+<thead>
+<tr>
+<th>编号</th>
+<th>图中名称</th>
+<th>检索词</th>
+<th>选用提示</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C1</td>
+<td>成本测算</td>
+<td>成本核算、微观成本法、costing</td>
+<td>哪些资源算入成本？说明视角、用量、单价与价格年。</td>
+</tr>
+<tr>
+<td>C2</td>
+<td>成本效果与成本效用分析</td>
+<td>成本效果分析、成本效用分析、CEA、CUA、ICER</td>
+<td>相对备选方案多花多少、增加多少健康产出？统一比较期与视角。</td>
+</tr>
+<tr>
+<td>C3</td>
+<td>QALY 与 DALY 计算</td>
+<td>质量调整生命年、伤残调整生命年</td>
+<td>区分健康获得和疾病负担，核对时间、效用或伤残权重。</td>
+</tr>
+<tr>
+<td>C4</td>
+<td>预算影响分析 BIA</td>
+<td>预算影响、budget impact analysis</td>
+<td>预算持有人每年将多支出多少？估算目标人群与采纳进度。</td>
+</tr>
+<tr>
+<td>C5</td>
+<td>卫生技术评估 HTA</td>
+<td>技术准入、health technology assessment</td>
+<td>围绕准入或支付决策，整合比较方案、效果、安全和经济证据。</td>
+</tr>
+<tr>
+<td>C6</td>
+<td>效率评价 SFA / DEA</td>
+<td>随机前沿分析、数据包络分析、技术效率</td>
+<td>机构投入产出是否可比？区分前沿假设和误差处理。</td>
+</tr>
+<tr>
+<td>C7</td>
+<td>医保支付标准测算 DRG / DIP</td>
+<td>按病种付费、病组权重、点值</td>
+<td>核对当地分组、费率或分值、病例组合和预算版本。</td>
+</tr>
+<tr>
+<td>C8</td>
+<td>利用公平性与集中指数分解</td>
+<td>卫生服务利用公平性、集中指数、CI、不平等分解</td>
+<td>服务是否集中于某些经济群体？说明需要调整与公平判断依据。</td>
+</tr>
+<tr>
+<td>C9</td>
+<td>空间可达性 2SFCA</td>
+<td>两步移动搜索法、两步浮动捕捉区法、服务可及性</td>
+<td>居民在出行时限内可获得多少供给？匹配服务容量、路网和人口。</td>
+</tr>
+<tr>
+<td>C10</td>
+<td>卫生人力测算 WISN</td>
+<td>工作量指标法、人员配置、卫生人力需求</td>
+<td>服务量需要多少人员？核对可用工时、规范工时及辅助工作。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="d-19">D 因果设计与效应估计（19 条）</h2>
+<table>
+<thead>
+<tr>
+<th>编号</th>
+<th>图中名称</th>
+<th>检索词</th>
+<th>选用提示</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D1</td>
+<td>倾向得分匹配 PSM</td>
+<td>倾向评分匹配、倾向性评分、propensity score matching</td>
+<td>明确目标人群、处理前混杂因素、共同支持和平衡。</td>
+</tr>
+<tr>
+<td>D2</td>
+<td>工具变量 IV</td>
+<td>工具变量法、2SLS、两阶段最小二乘</td>
+<td>工具如何改变处理？论证相关性、独立性、排除限制与效应适用人群。</td>
+</tr>
+<tr>
+<td>D3</td>
+<td>断点回归 RDD</td>
+<td>回归不连续、断点设计、regression discontinuity</td>
+<td>资格按阈值分配吗？检查运行变量、操纵和带宽，解释局部效应。</td>
+</tr>
+<tr>
+<td>D4</td>
+<td>合成控制法 SCM</td>
+<td>合成控制、synthetic control</td>
+<td>少数处理地区能否由未受影响地区加权模拟？检查处理前拟合。</td>
+</tr>
+<tr>
+<td>D5</td>
+<td>事件研究法</td>
+<td>动态效应、事件分析、event study</td>
+<td>相对实施时点的动态变化如何？说明参照期、对照支持和批次差异。</td>
+</tr>
+<tr>
+<td>D6</td>
+<td>双重差分 DID</td>
+<td>双差法、倍差法、差分中的差分、difference-in-differences</td>
+<td>有可比对照和前后数据时比较变化差，论证平行趋势与无预期。</td>
+</tr>
+<tr>
+<td>D7</td>
+<td>间断时间序列 ITS</td>
+<td>中断时间序列、分段回归、interrupted time series</td>
+<td>干预前后有连续多期记录时，核对水平、斜率、季节性和同期事件。</td>
+</tr>
+<tr>
+<td>D8</td>
+<td>三重差分 DDD</td>
+<td>三重差分法、triple differences</td>
+<td>哪个第三维度构成有意义的额外比较？说明差异趋势假设。</td>
+</tr>
+<tr>
+<td>D9</td>
+<td>目标试验模拟 TTE</td>
+<td>目标试验仿真、target trial emulation</td>
+<td>用观察资料模拟哪项试验？对齐资格、策略分配与随访零时点。</td>
+</tr>
+<tr>
+<td>D10</td>
+<td>逆概率加权与边际结构模型</td>
+<td>IPW、IPTW、MSM、逆概率加权法</td>
+<td>按处理或删失概率加权，检查时变混杂、极端权重和有效样本量。</td>
+</tr>
+<tr>
+<td>D11</td>
+<td>g 公式与双稳健估计</td>
+<td>g-formula、g-computation、AIPW、双重稳健</td>
+<td>区分干预下的标准化与双稳健估计，说明模型假设和估计目标。</td>
+</tr>
+<tr>
+<td>D12</td>
+<td>双重机器学习 DML</td>
+<td>去偏机器学习、double machine learning</td>
+<td>高维调整时说明目标参数、正交得分与交叉拟合的分组单位。</td>
+</tr>
+<tr>
+<td>D13</td>
+<td>合成双重差分 SDID</td>
+<td>合成差分、synthetic DID</td>
+<td>同时估计单位和时间权重，核对供体池和政策前拟合。</td>
+</tr>
+<tr>
+<td>D14</td>
+<td>定量偏倚与敏感性分析</td>
+<td>定量偏倚分析、QBA、未测混杂</td>
+<td>结论对误分类、选择或未测混杂有多敏感？说明参数来源。</td>
+</tr>
+<tr>
+<td>D15</td>
+<td>交错 DID 与分批处理</td>
+<td>分期实施、分批试点、交叠DID、分期DID、渐进式双重差分、staggered DID</td>
+<td>按首次实施批次界定可用对照、组别时间效应及聚合权重。</td>
+</tr>
+<tr>
+<td>D16</td>
+<td>熵平衡与重叠权重</td>
+<td>entropy balancing、overlap weights、平衡加权</td>
+<td>平衡哪些矩、侧重哪些人群？说明目标总体与加权后样本量。</td>
+</tr>
+<tr>
+<td>D17</td>
+<td>因果中介分析</td>
+<td>中介效应、causal mediation</td>
+<td>干预经何途径影响结局？画出中介时序并评估各路径混杂。</td>
+</tr>
+<tr>
+<td>D18</td>
+<td>交互作用与效应修饰</td>
+<td>交互效应、异质性、effect modification</td>
+<td>效应随人群如何变化？先定加法或乘法尺度，直接检验组间差异。</td>
+</tr>
+<tr>
+<td>D19</td>
+<td>干扰与溢出效应分析</td>
+<td>干预外溢、网络干扰、spillover、interference</td>
+<td>邻居接受干预会改变自己的结局吗？界定群组、暴露映射和比较条件。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="e-10">E 数据分析与预测（10 条）</h2>
+<table>
+<thead>
+<tr>
+<th>编号</th>
+<th>图中名称</th>
+<th>检索词</th>
+<th>选用提示</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>E1</td>
+<td>缺失数据与多重插补</td>
+<td>多重填补、MI、MICE、缺失值</td>
+<td>哪些记录为何缺失？匹配插补模型和分析模型，并考察缺失假设。</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>样本量与统计效能</td>
+<td>把握度、功效分析、power、样本量估计</td>
+<td>围绕主要结局、目标效应、设计效应和失访确定样本量。</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>LASSO 与弹性网</td>
+<td>正则化、惩罚回归、elastic net</td>
+<td>高维预测如何约束过拟合？在训练折内完成变换、选变量和调参。</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>随机森林与 XGBoost</td>
+<td>树模型、集成学习、RF、梯度提升、random forest</td>
+<td>非线性模型比基线预测好多少？统一验证样本与评价尺度。</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>聚类分析</td>
+<td>无监督分型、K-means、层次聚类</td>
+<td>没有预设标签时如何分型？核对尺度、距离、类数和稳定性。</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>贝叶斯统计</td>
+<td>贝叶斯推断、Bayesian、先验、后验</td>
+<td>如何结合先验与数据？检查收敛、拟合及先验敏感性。</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>纵向轨迹与潜类别</td>
+<td>轨迹模型、潜在类别、潜类别增长、LCA、LCGA</td>
+<td>变化模式是否可区分？检查时间编码、类别规模、后验概率和失访。</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>预测验证、校准与净获益</td>
+<td>预测模型验证、外部验证、校准曲线、决策曲线、DCA</td>
+<td>模型在新数据上表现如何？概率预测看区分、校准与适用阈值，数量预测看误差与区间覆盖。</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>时间序列预测</td>
+<td>ARIMA、指数平滑、需求预测、号源预测</td>
+<td>未来需要多少号源？按时间滚动验证，与季节性朴素基线比较。</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>地标分析与动态风险预测</td>
+<td>Landmarking、里程碑分析、动态预测</td>
+<td>随访至某一时点后，利用当时已知信息更新后续固定窗口风险。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="f-12">F 理论框架与实施科学（12 条）</h2>
+<p>选理论时先说明要解释的现象和分析层级。将核心构念对应到变量或访谈问题、测量时点与数据来源。明确备选解释及现有资料无法区分的部分。需要估计政策效应时，再单独说明比较设计与识别条件。</p>
+<p><strong>以社区夜诊为例</strong>，研究“谁使用”可用 F1 区分使能资源和需要。研究“为何有意愿却没来”可用 F4 区分意向、控制感与后续行为。研究“机构为什么开不起来”可用 F11 梳理人员和排班障碍。若要比较两种推广策略，再用 F12 设定采纳率和触达率，分别以符合条件的机构和居民为分母。</p>
+<table>
+<thead>
+<tr>
+<th>编号</th>
+<th>图中名称</th>
+<th>检索词</th>
+<th>选用提示</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>F1</td>
+<td>Andersen 卫生服务利用模型</td>
+<td>安德森模型、安德森卫生服务利用行为模型、安德森卫生服务利用模型、就医行为、Andersen model</td>
+<td>哪些人使用服务，为什么？以年龄等倾向特征、医保与距离等使能资源、自评健康等需要因素解释利用。</td>
+</tr>
+<tr>
+<td>F2</td>
+<td>Grossman 健康需求模型</td>
+<td>格罗斯曼模型、健康资本、健康投资、Grossman model</td>
+<td>时间成本与健康投资如何关联？分别测量健康存量、投资投入及其机会成本。</td>
+</tr>
+<tr>
+<td>F3</td>
+<td>健康信念模型 HBM</td>
+<td>健康信念模式、health belief model</td>
+<td>为什么不参加筛查？区分感知易感性、严重性、收益、障碍、行动线索和自我效能。</td>
+</tr>
+<tr>
+<td>F4</td>
+<td>计划行为理论 TPB</td>
+<td>行为意向、意向与行为、意愿与行为、主观规范、知觉行为控制、theory of planned behavior</td>
+<td>有意愿却未行动吗？测量态度、主观规范和感知行为控制，分别记录意向与随后行为。</td>
+</tr>
+<tr>
+<td>F5</td>
+<td>社会生态学模型</td>
+<td>社会生态模型、社会生态理论、social ecological model</td>
+<td>障碍出现在哪一层？区分个体、人际、组织、社区与政策层面的暴露和干预。</td>
+</tr>
+<tr>
+<td>F6</td>
+<td>健康公平与正义理论</td>
+<td>Rawls、罗尔斯、Sen、可行能力、健康正义</td>
+<td>按何种标准判断分配是否公平？先说明如何看待最不利群体或真实选择机会，再选指标。</td>
+</tr>
+<tr>
+<td>F7</td>
+<td>健康社会决定因素框架</td>
+<td>社会决定因素、SDH、SDOH、CSDH</td>
+<td>健康差距如何形成？把社会经济地位与居住、劳动条件和服务可及性等中间路径分开。</td>
+</tr>
+<tr>
+<td>F8</td>
+<td>委托代理与供方诱导需求</td>
+<td>委托代理理论、供给诱导需求、SID、principal-agent</td>
+<td>供方激励会改变服务量吗？明确角色、支付方式和信息差，排查患者需要与供方选址。</td>
+</tr>
+<tr>
+<td>F9</td>
+<td>市场失灵与政府干预</td>
+<td>公共品、外部性、信息不对称、市场失灵理论</td>
+<td>干预针对何种失灵？说明外部性、公共品或信息差与补贴、供给或监管工具的联系。</td>
+</tr>
+<tr>
+<td>F10</td>
+<td>制度变迁与路径依赖</td>
+<td>制度变迁理论、历史制度主义、path dependence</td>
+<td>为何沿用既有安排？用关键决策、转换成本、反馈与替代方案检验路径依赖解释。</td>
+</tr>
+<tr>
+<td>F11</td>
+<td>实施框架 CFIR / RE-AIM</td>
+<td>实施性研究综合框架、实施科学框架、实施障碍、机构采纳、RE-AIM、CFIR</td>
+<td>推广为何受阻，覆盖如何？用 CFIR 选障碍和促进因素，用 RE-AIM 定义触达、效果、采纳、实施与维持。</td>
+</tr>
+<tr>
+<td>F12</td>
+<td>实施科学研究设计</td>
+<td>实施策略、实施性研究、实施结局、Proctor、ERIC、Hybrid、StaRI</td>
+<td>如何评价推广策略？区分服务与实施策略，分别明确实施和健康结局、分配层级、分母及随访时间。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="g-11">G 定性、组态与结构模型（11 条）</h2>
+<table>
+<thead>
+<tr>
+<th>编号</th>
+<th>图中名称</th>
+<th>检索词</th>
+<th>选用提示</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>G1</td>
+<td>扎根理论</td>
+<td>扎根理论研究、grounded theory</td>
+<td>从资料发展何种解释？衔接理论抽样、持续比较、备忘录和范畴关系。</td>
+</tr>
+<tr>
+<td>G2</td>
+<td>结构方程模型 SEM</td>
+<td>潜变量、结构方程、structural equation modeling</td>
+<td>条目如何测量构念，构念之间有何关系？分别评估测量模型和结构模型。</td>
+</tr>
+<tr>
+<td>G3</td>
+<td>多层结构方程模型</td>
+<td>多水平结构方程、MSEM、multilevel SEM</td>
+<td>个体层面和机构层面的构念关系是否相同？分别识别组内与组间信息。</td>
+</tr>
+<tr>
+<td>G4</td>
+<td>模糊集定性比较分析 fsQCA</td>
+<td>定性比较分析、组态分析、模糊集、QCA</td>
+<td>哪些条件组合符合必要或充分关系？交代校准依据、真值表和稳健性。</td>
+</tr>
+<tr>
+<td>G5</td>
+<td>半结构式深度访谈</td>
+<td>半结构访谈、深度访谈、in-depth interview</td>
+<td>个人如何经历服务过程？按研究目的抽样，保留追问、原话和反思记录。</td>
+</tr>
+<tr>
+<td>G6</td>
+<td>焦点小组</td>
+<td>焦点团体、焦点小组访谈、focus group</td>
+<td>群体互动怎样呈现规范和分歧？记录发言之间的回应与情境。</td>
+</tr>
+<tr>
+<td>G7</td>
+<td>主题分析</td>
+<td>反思性主题分析、质性主题分析、访谈主题分析、thematic analysis</td>
+<td>访谈中有哪些意义模式？交代从编码到主题的证据。计算主题模型见 J2。</td>
+</tr>
+<tr>
+<td>G8</td>
+<td>框架分析</td>
+<td>框架法、框架矩阵、framework method</td>
+<td>如何比较不同人群对同一服务的体验？构建个案与主题矩阵并追溯原文。</td>
+</tr>
+<tr>
+<td>G9</td>
+<td>定性内容分析</td>
+<td>质性内容分析、qualitative content analysis</td>
+<td>文本如何表达概念？定义分析单位、语境、类别和编码规则。</td>
+</tr>
+<tr>
+<td>G10</td>
+<td>民族志与参与观察</td>
+<td>田野调查、参与式观察、ethnography</td>
+<td>组织日常惯例如何运作？结合观察、田野笔记与研究者位置。</td>
+</tr>
+<tr>
+<td>G11</td>
+<td>案例研究</td>
+<td>个案研究、单案例、多案例、case study</td>
+<td>界定案例和时段，用多种材料解释真实情境与过程差异。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="h-5">H 证据综合（5 条）</h2>
+<table>
+<thead>
+<tr>
+<th>编号</th>
+<th>图中名称</th>
+<th>检索词</th>
+<th>选用提示</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>H1</td>
+<td>系统评价与证据分级</td>
+<td>系统综述、系统性评价、GRADE、systematic review</td>
+<td>聚焦具体问题，预设纳排、检索、偏倚评价和证据确定性判断。</td>
+</tr>
+<tr>
+<td>H2</td>
+<td>成对 Meta 分析</td>
+<td>传统Meta分析、两两Meta分析、荟萃分析、pairwise meta-analysis</td>
+<td>同一比较能否合并？统一结局、效应方向、设计与随访时点。</td>
+</tr>
+<tr>
+<td>H3</td>
+<td>网状 Meta 分析 NMA</td>
+<td>网络Meta分析、网状荟萃分析、network meta-analysis</td>
+<td>多干预是否可比且连通？检查传递性、多臂相关和不一致性。</td>
+</tr>
+<tr>
+<td>H4</td>
+<td>Meta-meta 与伞状综述</td>
+<td>伞形综述、综述的综述、umbrella review</td>
+<td>综述间为何结论不同？先追踪原始研究重叠和综述质量。</td>
+</tr>
+<tr>
+<td>H5</td>
+<td>范围综述</td>
+<td>范围性综述、范围审查、scoping review</td>
+<td>概念、研究类型和证据缺口是什么？明确资料制图范围。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="i-6">I 模拟与决策（6 条）</h2>
+<table>
+<thead>
+<tr>
+<th>编号</th>
+<th>图中名称</th>
+<th>检索词</th>
+<th>选用提示</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>I1</td>
+<td>蒙特卡洛方法学模拟</td>
+<td>蒙特卡罗模拟、Monte Carlo、ADEMP</td>
+<td>已知真值下方法表现如何？报告偏倚、覆盖、效能与模拟误差。</td>
+</tr>
+<tr>
+<td>I2</td>
+<td>概率敏感性分析 PSA</td>
+<td>概率敏感度分析、probabilistic sensitivity analysis</td>
+<td>输入参数的不确定性如何影响决策？保留参数相关性和阈值范围。</td>
+</tr>
+<tr>
+<td>I3</td>
+<td>个体微观模拟</td>
+<td>微观仿真、microsimulation</td>
+<td>个体既往经历如何改变后续风险？记录状态历史与校准目标。</td>
+</tr>
+<tr>
+<td>I4</td>
+<td>离散事件模拟 DES</td>
+<td>离散事件仿真、排队模拟、discrete event simulation</td>
+<td>资源受限时要等多久？设定到达、服务、排队规则与容量。</td>
+</tr>
+<tr>
+<td>I5</td>
+<td>系统动力学 SD</td>
+<td>系统动力学模型、system dynamics</td>
+<td>反馈与时滞怎样影响系统？界定存量、流量和系统边界。</td>
+</tr>
+<tr>
+<td>I6</td>
+<td>多主体模型 ABM</td>
+<td>基于主体的模拟、多智能体、agent-based model</td>
+<td>主体相互作用如何形成群体现象？明确行为规则、接触网络和验证目标。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="j-ai-4">J 政策文本与 AI 评价（4 条）</h2>
+<table>
+<thead>
+<tr>
+<th>编号</th>
+<th>图中名称</th>
+<th>检索词</th>
+<th>选用提示</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>J1</td>
+<td>三维政策框架与 PMC 指数</td>
+<td>政策工具、政策量化、PMC指数模型、政策建模一致性</td>
+<td>政策覆盖哪些目标和对象？明确文本范围、编码单位、指标依据和权重。</td>
+</tr>
+<tr>
+<td>J2</td>
+<td>主题分析 LDA / BERTopic</td>
+<td>主题模型、主题建模、主题挖掘、政策主题分析、政策文本主题分析、topic modeling</td>
+<td>大批文本中有哪些主题？检查参数、主题稳定性与代表原文。访谈意义分析见 G7。</td>
+</tr>
+<tr>
+<td>J3</td>
+<td>大模型辅助编码与关系抽取</td>
+<td>LLM辅助编码、智能编码、信息抽取、关系抽取</td>
+<td>文本能否转成可追溯变量？保存原文位置、版本、人工参照与错误记录。</td>
+</tr>
+<tr>
+<td>J4</td>
+<td>医疗大模型配对评价</td>
+<td>医疗AI评价、人机比较、大语言模型评价、LLM评价</td>
+<td>同一批病例上模型与人工表现如何？保留配对关系、独立参照、失败和安全错误。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="aj">延伸阅读（不占 A–J 编号）</h2>
+<table>
+<thead>
+<tr>
+<th>入口</th>
+<th>检索词</th>
+<th>适用情境</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../dce-design-assistant-skill.html">离散选择实验</a></td>
+<td>DCE、离散选择试验、discrete choice experiment</td>
+<td>比较服务属性与居民偏好，明确属性水平、选择集及任务负担。</td>
+</tr>
+<tr>
+<td><a href="../markov-model-skill.html">马尔可夫模型</a></td>
+<td>Markov、马尔科夫模型、状态转移模型</td>
+<td>评价长期成本与结局，检查状态、周期、转移概率及历史依赖。</td>
+</tr>
+<tr>
+<td><a href="bibliometrics.html">文献耦合</a></td>
+<td>书目耦合、bibliographic coupling</td>
+<td>按共享参考文献度量关联，记录参考文献缺失与覆盖情况。</td>
+</tr>
+<tr>
+<td><a href="../cross-cohort-harmonization-skill.html">跨队列协调</a></td>
+<td>跨队列 harmonization、跨国协调、跨库协调、变量协调</td>
+<td>核对共同概念、题干、波次、样本范围和计量单位后再比较。</td>
+</tr>
+</tbody>
+</table>
+<p>文献耦合的本地计算入口是 <a href="../../skills/scripts/coupling.py">coupling.py</a>。</p><p class="note">思娴 · 社医卫管方法库 · 教学参数与代码接口需结合实际数据、软件版本和研究设计核对。</p></article></main><script defer src="../../tracker.js?v=20261029complete1"></script><script type="module" src="../../skill-usage.mjs?v=20261029complete1"></script></body></html>

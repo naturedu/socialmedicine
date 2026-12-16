@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>实施科学：让有证据的服务在真实场景中被采用和持续使用 · 思娴 社医卫管科研助手</title><link rel="stylesheet" href="../guide.css"></head><body><header><a class="back" href="../index.html#methods">← 方法工作台</a><a href="../skills-hub.html">技能中心</a><a href="../database-skills.html">🌱 数据库</a><a href="../guides/method-map.html">🧭 逻辑地图</a><a href="../skills/implementation-science-skill.md" download>下载 Markdown</a></header><main><aside aria-label="章节目录"><div class="toc">
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>F12 实施科学：让有证据的服务在真实场景中被采用和持续使用 · 思娴 社医卫管科研助手</title><link rel="stylesheet" href="../guide.css"></head><body><header><a class="back" href="../index.html#methods">← 方法工作台</a><a href="../skills-hub.html">技能中心</a><a href="../database-skills.html">🌱 数据库</a><a href="../guides/method-map.html">🧭 逻辑地图</a><a href="../skills/implementation-science-skill.md" download>下载 Markdown</a></header><main><aside aria-label="章节目录"><div class="toc">
 <ul>
 <li><a href="#1">1. 把研究问题写成可执行句子</a></li>
 <li><a href="#2">2. 框架按任务分工</a></li>
@@ -8,15 +8,15 @@
 <li><a href="#6">6. 数据与分析</a></li>
 <li><a href="#7">7. 公平与标准化病人联用</a></li>
 <li><a href="#8-stari">8. 按StaRI交付</a></li>
-<li><a href="#_2">核对来源</a></li>
-<li><a href="#_3">教学代码：可以单独下载，也可展开复制</a><ul>
+<li><a href="#_1">核对来源</a></li>
+<li><a href="#_2">教学代码</a><ul>
 <li><a href="#r">机构层级分析 · R</a></li>
 <li><a href="#stata">机构层级分析 · STATA</a></li>
 </ul>
 </li>
 </ul>
 </div>
-</aside><article><h1 id="_1">实施科学：让有证据的服务在真实场景中被采用和持续使用</h1>
+</aside><article><h1 id="f12">F12 实施科学：让有证据的服务在真实场景中被采用和持续使用</h1>
 <p>先区分<strong>要落实的服务/干预</strong>（innovation/intervention）与<strong>帮助它落实的实施策略</strong>（strategy）。例如，“规范的慢病随访服务”与“为实施该服务提供培训、反馈和促进支持”是两条不同的线。研究应同时明确谁采用、如何交付、为何受阻、产生何种结果。[I1–I4]</p>
 <h2 id="1">1. 把研究问题写成可执行句子</h2>
 <p>在【场景与机构】中，为【人群】落实【已有证据的服务】时，针对【已识别障碍】，由【执行者】实施【策略及剂量】，相对于【比较条件】，在【时间窗】内改善【主要实施结局】，并观察【服务或健康结局】。</p>
@@ -146,7 +146,8 @@
 <h2 id="8-stari">8. 按StaRI交付</h2>
 <p>分别报告服务干预、实施策略及其依据；交代情境、适应性修改、设计、比较、主要分母、过程、实施/健康结局和局限。交付研究问题表、框架—构念映射、逻辑模型、策略操作表、测量字典、混合方法联合展示、分析计划与报告核对表。[I7]</p>
 <p>可复制提问：<strong>“我想提高基层指南采纳。请区分服务干预与实施策略，用CFIR选择障碍、RE-AIM定义分母，并比较hybrid 1/2/3的适用条件。”</strong></p>
-<h2 id="_2">核对来源</h2>
+<h2 id="_1">核对来源</h2>
+<p>本篇方括号及下列 I1 至 I8 是篇内参考文献序号。图谱中的 I 类另指模拟与决策。</p>
 <ul>
 <li>I1. Damschroder等，2022，更新版CFIR。<a href="https://link.springer.com/article/10.1186/s13012-022-01245-0">原文</a>。</li>
 <li>I2. CFIR User Guide，2025，五步使用指南。<a href="https://link.springer.com/article/10.1186/s13012-025-01450-7">原文</a>。</li>
@@ -160,7 +161,8 @@
 <p>核对日期：2026-10-24。<a href="../data/sp-implementation-sources.json">完整题名、DOI、作者及核验范围</a>。本文为本站原创教学整理，未复制论文全文。</p>
 <!-- BEGIN TEACHING CODE -->
 
-<h2 id="_3">教学代码：可以单独下载，也可展开复制</h2>
+<h2 id="_2">教学代码</h2>
+<p>以下为独立模拟示例。Stata 代码含清空内存命令，只在独立空白会话中运行。</p>
 <h3 id="r">机构层级分析 · R</h3>
 <p><a href="../skills/scripts/implementation_science_demo.R" download>下载脚本</a></p>
 <pre><code class="language-r"># Original teaching simulation: same clinical service, two implementation strategies.

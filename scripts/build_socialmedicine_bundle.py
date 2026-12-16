@@ -6,10 +6,21 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-CATALOGUES = ["methods", "code-library", "tools", "library", "figures", "institutions", "journals",
+CATALOGUES = ["methods", "method-guide", "sp-implementation-sources", "code-library", "tools", "library", "figures", "institutions", "journals",
               "sources", "insurance-timeline", "method-sources", "method-authorities", "database-skills", "database-sources", "visual-skills",
               "public-topic-records", "public-topic-analysis", "public-topic-taxonomy"]
 EXTENSIONS = {".md", ".py", ".R", ".do", ".json", ".txt", ".yaml", ".yml"}
+ATLAS_DICTIONARIES = ("standardized-patient-data-dictionary.csv", "implementation-science-data-dictionary.csv")
+
+
+def atlas_links(relative, content):
+    """Map repository-relative links to paths inside the installed skill."""
+    if relative == "references/method-atlas.md":
+        return (content.replace("](../../data/", "](../assets/data/")
+                .replace("](../../method-atlas.html)", "](../assets/method-atlas.html)"))
+    if relative in ("standardized-patient-skill.md", "implementation-science-skill.md"):
+        return content.replace("](../data/", "](assets/data/")
+    return content
 
 
 def write_bundle(path, files):
@@ -42,12 +53,15 @@ def build(output):
         content = source.read_text(encoding="utf-8-sig")
         if relative != "socialmedicineskills.md":
             content = content.replace("](socialmedicineskills.md)", "](SKILL.md)").replace("](../socialmedicineskills.md)", "](../SKILL.md)")
-        files["socialmedicineskills/" + name] = content.encode("utf-8")
+        files["socialmedicineskills/" + name] = atlas_links(relative, content).encode("utf-8")
     # Public metadata only: no figures, user photographs, PDFs or full manuscripts.
     for catalogue in CATALOGUES:
         source = ROOT / "data" / (catalogue + ".json")
         if source.exists():
             files["socialmedicineskills/assets/data/" + source.name] = source.read_bytes()
+    for name in ATLAS_DICTIONARIES:
+        files["socialmedicineskills/assets/data/" + name] = (ROOT / "data" / name).read_bytes()
+    files["socialmedicineskills/assets/method-atlas.html"] = (ROOT / "method-atlas.html").read_bytes()
     files["socialmedicineskills/LICENSE"] = (ROOT / "LICENSE").read_bytes()
     files["socialmedicineskills/THIRD_PARTY_NOTICES.md"] = (ROOT / "THIRD_PARTY_NOTICES.md").read_bytes()
     stats = {"skill-download-stats/"+p.relative_to(ROOT / "skills/skill-download-stats").as_posix(): p.read_bytes()

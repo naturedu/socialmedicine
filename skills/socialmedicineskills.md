@@ -1,11 +1,11 @@
 ---
 name: socialmedicineskills
-description: 思娴 社医卫管科研助手。社会医学与卫生事业管理研究工具：方法与 Stata/R 代码速查、文献检索核验、主题与耦合分析、公开院校期刊和项目资源、医保政策时间线、管理世界及国际期刊写作审读。用于研究方法与资料整理，不将私人稿件或未公开选题写入公共库。
+description: 思娴 社医卫管科研助手。社会医学与卫生事业管理研究工具。按 A–J 编号、名称或研究问题查阅图谱中的 123 条方法与理论框架，选择研究设计和理论构念，查找 Stata/R 代码。支持文献检索核验、主题与耦合分析、公开院校期刊和项目资源、医保政策时间线、管理世界及国际期刊写作审读。用于研究方法与资料整理，不将私人稿件或未公开选题写入公共库。
 ---
 
 # 思娴 社医卫管科研助手
 
-维护原有公开作者署名：杜思娴（Du Sixian）。代码与原创说明沿用仓库 MIT 许可；论文、题录数据库与期刊图片适用各自权利。整理日期：2026-10-29。
+维护原有公开作者署名：杜思娴（Du Sixian）。代码与原创说明沿用仓库 MIT 许可；论文、题录数据库与期刊图片适用各自权利。研究方法图谱采用 2026 年 12 月版，方法与来源沿用各自核验日期。
 
 ## 从一个研究问题开始（默认入口）
 
@@ -21,6 +21,7 @@ description: 思娴 社医卫管科研助手。社会医学与卫生事业管理
 
 - **盖茨基金、CNS 与《管理世界》主题分析**：读[公开主题库](references/public-topics.md)。按来源集合、主刊/相关期刊和书评分开统计；公开题名与出处保留，私人材料排除。
 
+- **方法与理论查找**　按编号、图名、缩写或研究问题查[研究方法图谱](references/method-atlas.md)。保留 A–J 原编号，四项延伸阅读单列。可在技能根目录运行 [method_lookup.py](scripts/method_lookup.py)，例如 `python scripts/method_lookup.py D6 D7`。按返回的本地章节和来源登记核对。用 F1–F12 选理论时，说明构念如何对应可观察变量、访谈问题或实施结局。同名方法按资料类型和研究目标区分。
 - **方法选择和分析代码**：先读[四类分析主线与定性支撑](method-map.md)，再查[医学与卫管方法扩展](references/clinical-methods.md)及[原有方法手册](methods-89.md)。当前速查目录共123条，按描述性分析、相关性分析、因果推断、预测分析导航；定性、共识、组态与综合评价保留独立属性。
 - **检索、题录核验和图片整理**：读 [证据与语料工作流](references/evidence-workflow.md)。出版者正式栏目与数据库通用文献类型不能混用；纳入、排除、待核分开。
 - **关键词、时间演变、机构作者及聚类/耦合**：读 [文献计量口径](references/bibliometrics.md)。需要确定性计算时使用 `scripts/coupling.py`，不把网络结构解释为因果或研究质量。
@@ -139,5 +140,5 @@ description: 思娴 社医卫管科研助手。社会医学与卫生事业管理
 
 ## 标准化病人与实施研究
 
-- [模拟与标准化病人 SP / USP](standardized-patient-skill.md)：剧本、评分、一致性与机构层级分析。
-- [实施科学](implementation-science-skill.md)：CFIR、RE-AIM、Proctor、ERIC、hybrid与StaRI，含字段模板与教学代码。
+- [A10 模拟与标准化病人 SP / USP](standardized-patient-skill.md)：剧本、评分、一致性与机构层级分析。
+- [F12 实施科学研究设计](implementation-science-skill.md)：CFIR、RE-AIM、Proctor、ERIC、hybrid与StaRI，含字段模板与教学代码。
