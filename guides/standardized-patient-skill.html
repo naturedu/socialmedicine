@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>模拟与标准化病人：把服务过程变成可比较的证据 · 思娴 社医卫管科研助手</title><link rel="stylesheet" href="../guide.css"></head><body><header><a class="back" href="../index.html#methods">← 方法工作台</a><a href="../skills-hub.html">技能中心</a><a href="../database-skills.html">🌱 数据库</a><a href="../guides/method-map.html">🧭 逻辑地图</a><a href="../skills/standardized-patient-skill.md" download>下载 Markdown</a></header><main><aside aria-label="章节目录"><div class="toc">
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A10 模拟与标准化病人：把服务过程变成可比较的证据 · 思娴 社医卫管科研助手</title><link rel="stylesheet" href="../guide.css"></head><body><header><a class="back" href="../index.html#methods">← 方法工作台</a><a href="../skills-hub.html">技能中心</a><a href="../database-skills.html">🌱 数据库</a><a href="../guides/method-map.html">🧭 逻辑地图</a><a href="../skills/standardized-patient-skill.md" download>下载 Markdown</a></header><main><aside aria-label="章节目录"><div class="toc">
 <ul>
 <li><a href="#1">1. 先选研究用途</a></li>
 <li><a href="#2">2. 剧本与评分表怎样制作</a></li>
@@ -8,15 +8,15 @@
 <li><a href="#6">6. 分析如何排布</a></li>
 <li><a href="#7">7. 与实施科学怎样联用</a></li>
 <li><a href="#8">8. 最终交付清单</a></li>
-<li><a href="#_2">核对来源</a></li>
-<li><a href="#_3">教学代码：可以单独下载，也可展开复制</a><ul>
+<li><a href="#_1">核对来源</a></li>
+<li><a href="#_2">教学代码</a><ul>
 <li><a href="#r">机构层级分析 · R</a></li>
 <li><a href="#stata">机构层级分析 · STATA</a></li>
 </ul>
 </li>
 </ul>
 </div>
-</aside><article><h1 id="_1">模拟与标准化病人：把服务过程变成可比较的证据</h1>
+</aside><article><h1 id="a10">A10 模拟与标准化病人：把服务过程变成可比较的证据</h1>
 <p>标准化病人（standardized patient, SP）通常由经过训练的人按剧本稳定呈现病史、行为和反应；模拟病人（simulated patient）在文献中有时与之互用。这里强调可重复呈现和测量一致性。它不是 Markov 微观模拟，也不是让大模型生成“真实患者”。</p>
 <h2 id="1">1. 先选研究用途</h2>
 <table>
@@ -89,7 +89,7 @@
 <h2 id="8">8. 最终交付清单</h2>
 <p>研究问题与估计目标、剧本版本、评分依据、抽样与功效方案、伦理与安全文件、训练及一致性记录、字段字典、访问流程图、分析计划、可复现代码和限制说明。</p>
 <p>可复制提问：<strong>“我想用标准化病人比较基层服务质量。请帮我定义主要结局、剧本、抽样、机构相关性、识别记录和R分析方案。”</strong></p>
-<h2 id="_2">核对来源</h2>
+<h2 id="_1">核对来源</h2>
 <ul>
 <li>S1. Lewis KL 等，2017，ASPE Standards of Best Practice。<a href="https://www.aspeducators.org/assets/docs/ASPE%20SOBP%202.7.20.pdf">官方全文</a> · <a href="https://doi.org/10.1186/s41077-017-0043-4">DOI</a>。使用范围：训练、安全、情境与质量保证。</li>
 <li>S2. King JJC 等，2019，How to do (or not to do)… using the standardized patient method to measure clinical quality of care in LMIC health facilities。<a href="https://pubmed.ncbi.nlm.nih.gov/31424494/">PubMed</a> · <a href="https://doi.org/10.1093/heapol/czz078">DOI</a>。使用范围：USP方法与测量边界。</li>
@@ -98,7 +98,8 @@
 <p>题名、DOI、期刊与作者核对日期：2026-10-24。<a href="../data/sp-implementation-sources.json">来源登记</a>。本站为原创方法导读，不复制论文全文。</p>
 <!-- BEGIN TEACHING CODE -->
 
-<h2 id="_3">教学代码：可以单独下载，也可展开复制</h2>
+<h2 id="_2">教学代码</h2>
+<p>以下为独立模拟示例。Stata 代码含清空内存命令，只在独立空白会话中运行。</p>
 <h3 id="r">机构层级分析 · R</h3>
 <p><a href="../skills/scripts/standardized_patient_demo.R" download>下载脚本</a></p>
 <pre><code class="language-r"># Original teaching simulation. No patient data and no clinical recommendations.

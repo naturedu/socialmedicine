@@ -1,6 +1,8 @@
 # 思娴 社医卫管科研助手
 
-[科研工作台](https://naturedu.github.io/socialmedicine/) · [项目与导师检索](https://naturedu.github.io/socialmedicine/explore.html) · [技能中心](https://naturedu.github.io/socialmedicine/skills-hub.html) · [安装包](https://naturedu.github.io/socialmedicine/downloads/socialmedicineskills.zip)
+[科研工作台](https://naturedu.github.io/socialmedicine/) · [项目与导师检索](https://naturedu.github.io/socialmedicine/explore.html) · [技能中心](https://naturedu.github.io/socialmedicine/skills-hub.html) · [研究方法图谱](https://naturedu.github.io/socialmedicine/method-atlas.html) · [安装包](https://naturedu.github.io/socialmedicine/downloads/socialmedicineskills.zip)
+
+[2026 年 12 月研究方法图谱](skills/references/method-atlas.md)按 10 个专题收录 123 条方法与框架，另列 4 项延伸阅读。按编号、名称、缩写或图中问题检索，例如在仓库根目录运行 `python skills/scripts/method_lookup.py F1 F11 F12`。下载技能包后，也可以离线打开 `assets/method-atlas.html`。
 
 2026-12-12 更新。网站、主技能和安装包统一使用中文显示名，保留 socialmedicineskills 安装目录和旧链接。新增项目与导师查询页，和以往的主题汇总分开展示。仅公开检索必要的字段，不发布个人申请书、私人联络信息、未发表选题和本地工作文件。各库的来源、范围与状态见 [数据说明](data/explorer/README.md)。旧版汇总说明记录历史版本。
 

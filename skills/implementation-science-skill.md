@@ -3,7 +3,7 @@ name: implementation-science
 description: 实施科学完整路线：临床/服务干预与实施策略分离，CFIR、RE-AIM、Proctor实施结局、ERIC、hybrid 1/2/3、混合方法、分母与层级、R/Stata教学分析和StaRI报告。
 ---
 
-# 实施科学：让有证据的服务在真实场景中被采用和持续使用
+# F12 实施科学：让有证据的服务在真实场景中被采用和持续使用
 
 先区分**要落实的服务/干预**（innovation/intervention）与**帮助它落实的实施策略**（strategy）。例如，“规范的慢病随访服务”与“为实施该服务提供培训、反馈和促进支持”是两条不同的线。研究应同时明确谁采用、如何交付、为何受阻、产生何种结果。[I1–I4]
 
@@ -79,6 +79,8 @@ Proctor等区分可接受性、采纳、适切性、可行性、忠实度、实�
 
 ## 核对来源
 
+本篇方括号及下列 I1 至 I8 是篇内参考文献序号。图谱中的 I 类另指模拟与决策。
+
 - I1. Damschroder等，2022，更新版CFIR。[原文](https://link.springer.com/article/10.1186/s13012-022-01245-0)。
 - I2. CFIR User Guide，2025，五步使用指南。[原文](https://link.springer.com/article/10.1186/s13012-025-01450-7)。
 - I3. RE-AIM框架团队。[官方五维说明](https://re-aim.org/learn/what-is-re-aim/)。
@@ -92,7 +94,9 @@ Proctor等区分可接受性、采纳、适切性、可行性、忠实度、实�
 
 <!-- BEGIN TEACHING CODE -->
 
-## 教学代码：可以单独下载，也可展开复制
+## 教学代码
+
+以下为独立模拟示例。Stata 代码含清空内存命令，只在独立空白会话中运行。
 
 ### 机构层级分析 · R
 
