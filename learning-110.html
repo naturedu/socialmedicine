@@ -715,7 +715,7 @@ function explorer(people){
  const caption=people?`人物资料 ${n.people.length}　/　院系 ${n.units.length}　/　活动 ${n.meets.length}`:'G0405 ＋ G0406　/　政策选编更新至 '+DB.topics[2][0].label.slice(0,10)
  const facts=people?`<details class="ixDetails"><summary>全貌分析　·　${n.orgs} 种单位署名的研究议题</summary><p>${esc(n.notes[0])}</p>${bars}${n.notes.slice(1).map(x=>'<p>'+esc(x)+'</p>').join('')}<p class="sub">${esc(n.limits)}</p></details>`:`<button class="ixNews" id="latest"><small>最新选读　/　${esc(DB.topics[2][0].label)}</small><br>${esc(DB.topics[2][0].title)} →</button>`
  main.innerHTML=`<div class="narrow page ix"><div class="over">${caption}</div><h1 class="pageTitle">${people?'学者、院校与会议':'理论、概念与政策解读'}</h1>
- <p class="sub">${people?'从报告题目追溯公开资料。议程列名不表示实际到会，同单位或同场活动不能证明合作与师承。':'从定义、测量与常见误区进入理论，也可以沿着政策原文找研究问题。'}</p>${facts}
+ <p class="sub">${people?'从报告题目追溯公开资料。议程列名不表示实际到会，同单位或同场活动不能证明合作与师承。':'从定义、测量与常见误区进入理论，也可以沿着政策原文找研究问题。 <a class="link" href="https://naturedu.github.io/socialmedicinetheoryskills/" target="_blank" rel="noopener noreferrer">社会医学理论大师 · 100 个理论与写作示例 ↗</a>'}</p>${facts}
  <div id="ixTop">${search('ixQ',people?'人名、学校、报告或研究方向':'搜理论、英文缩写、政策或文号')}</div>
  <div class="ixchips">${shortcuts.map(x=>`<button data-s="${x}">${x}</button>`).join('')}<button data-s="">清空</button></div>
  <div id="ixTabs" class="ixchips"></div>

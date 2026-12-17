@@ -35,6 +35,8 @@ description: 1.10 支持多轮研究设计追问、博士论文署名检索、26
 
 - **盖茨基金、CNS 与《管理世界》主题分析**：读[公开主题库](references/public-topics.md)。按来源集合、主刊/相关期刊和书评分开统计；公开题名与出处保留，私人材料排除。
 
+- **[社会医学理论大师](https://naturedu.github.io/socialmedicinetheoryskills/)**　按研究问题、理论名称或 001–100 编号，查阅适用性、必要性、理论来源与作者、既往论文和标书写作示例。已安装 `$socialmedicinetheoryskills` 时，按选定编号调取理论卡和研究资料。未安装时可直接使用网页版或[下载独立技能包](https://github.com/naturedu/socialmedicinetheoryskills/releases/latest/download/socialmedicinetheoryskills.zip)。保留原图谱的 F1–F12 编号，按名称核对对应关系。
+
 - **方法与理论查找**　按编号、图名、缩写或研究问题查[研究方法图谱](references/method-atlas.md)。保留 A–J 原编号，四项延伸阅读单列。可在技能根目录运行 [method_lookup.py](scripts/method_lookup.py)，例如 `python scripts/method_lookup.py D6 D7`。按返回的本地章节和来源登记核对。用 F1–F12 选理论时，说明构念如何对应可观察变量、访谈问题或实施结局。同名方法按资料类型和研究目标区分。
 - **方法选择和分析代码**：先读[四类分析主线与定性支撑](method-map.md)，再查[医学与卫管方法扩展](references/clinical-methods.md)及[原有方法手册](methods-89.md)。当前速查目录共123条，按描述性分析、相关性分析、因果推断、预测分析导航；定性、共识、组态与综合评价保留独立属性。
 - **检索、题录核验和图片整理**：读 [证据与语料工作流](references/evidence-workflow.md)。出版者正式栏目与数据库通用文献类型不能混用；纳入、排除、待核分开。
