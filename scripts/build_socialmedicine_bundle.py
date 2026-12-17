@@ -6,7 +6,7 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-CATALOGUES = ["methods", "method-guide", "sp-implementation-sources", "code-library", "tools", "library", "figures", "institutions", "journals",
+CATALOGUES = ["learning-110", "methods", "method-guide", "sp-implementation-sources", "code-library", "tools", "library", "figures", "institutions", "journals",
               "sources", "insurance-timeline", "method-sources", "method-authorities", "database-skills", "database-sources", "visual-skills",
               "public-topic-records", "public-topic-analysis", "public-topic-taxonomy"]
 EXTENSIONS = {".md", ".py", ".R", ".do", ".json", ".txt", ".yaml", ".yml"}
@@ -15,6 +15,8 @@ ATLAS_DICTIONARIES = ("standardized-patient-data-dictionary.csv", "implementatio
 
 def atlas_links(relative, content):
     """Map repository-relative links to paths inside the installed skill."""
+    if relative == "socialmedicineskills.md":
+        return content.replace("](../learning-110.html)", "](assets/learning-110.html)")
     if relative == "references/method-atlas.md":
         return (content.replace("](../../data/", "](../assets/data/")
                 .replace("](../../method-atlas.html)", "](../assets/method-atlas.html)"))
@@ -61,6 +63,7 @@ def build(output):
             files["socialmedicineskills/assets/data/" + source.name] = source.read_bytes()
     for name in ATLAS_DICTIONARIES:
         files["socialmedicineskills/assets/data/" + name] = (ROOT / "data" / name).read_bytes()
+    files["socialmedicineskills/assets/learning-110.html"] = (ROOT / "learning-110.html").read_bytes()
     files["socialmedicineskills/assets/method-atlas.html"] = (ROOT / "method-atlas.html").read_bytes()
     files["socialmedicineskills/LICENSE"] = (ROOT / "LICENSE").read_bytes()
     files["socialmedicineskills/THIRD_PARTY_NOTICES.md"] = (ROOT / "THIRD_PARTY_NOTICES.md").read_bytes()

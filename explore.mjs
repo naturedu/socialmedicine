@@ -3,7 +3,7 @@ const sources={
  mo:['教育部人文社会科学研究项目','ma','2016—2025 年。专题含 1,408 条正式立项与 169 条状态待核记录。原表另含公示，核验状态请看各批公告。','grants.html#moe',['老龄化','卫生服务','生育']],
  nf:['国家自然科学基金','nfa','健康治理专题为 2016—2023 年 748 项。扩展到原表可查 1988—2023 年部分结题档案，代码按平台回溯归类，未逐项在线核验。','nsfc-governance.html',['G0405','G0406','医疗保险']],
  ga:['盖茨基金','grand','1994 年 3 月至 2026 年 10 月的公开资助快照。请用英文检索原始用途。承诺金额与实际拨款分别核算。','gates-grants.html',['primary health care','China','mental health']],
- post:['中国博士后科学基金面上资助',null,'第 78、79 批收录获资助通知，第 80 批为拟资助公示版本。展开后可查官方 PDF，部分人员未在公开附件中列出。','https://www.chinapostdoctor.org.cn/',['78','79','拟资助']],
+ post:['中国博士后科学基金面上资助',null,'按研究主题、题名或基金编号查社医卫管博士后面上项目及其关联论文。','https://www.chinapostdoctor.org.cn/',['78','79','拟资助']],
  un:['院校与研究机构',null,'53 条院系方向与 91 条机构入口可能重合。展开记录查看官方链接与招生说明。','index.html#match',['卫生经济','中山大学','香港']],
  me:['导师与研究方向',null,'8 个院系的 17 条教师资料，其中 8 条标注官网确认博导。博士指导记录、硕导资格及退休状态分开标明。','index.html#match',['官网确认博士生导师','北京大学','卫生政策']]
 }
@@ -99,7 +99,7 @@ function render(){
 }
 function turn(delta){page+=delta;render();count.scrollIntoView({block:'start'})}
 function show(){
- const key=location.hash.slice(1)
+ const key=location.hash.slice(1);if(key==='post'){location.replace('learning-110.html#awards');return}
  source=Object.hasOwn(sources,key)?key:'ns'
  extended=false;q.value='';load()
 }

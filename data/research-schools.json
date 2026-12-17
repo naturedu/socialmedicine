@@ -1284,5 +1284,39 @@
         "url": "https://www.nankai.edu.cn/"
       }
     ]
+  },
+  {
+    "id": "sustech-sph",
+    "school": "南方科技大学",
+    "department": "公共卫生及应急管理学院",
+    "region": "广东·深圳",
+    "focus": [
+      "卫生政策实施与公平性评价",
+      "卫生体系改革与社区卫生服务",
+      "基层慢性病管理与实施科学",
+      "医疗资源空间规划与可及性"
+    ],
+    "programs": [
+      "研究方向索引，专业和学位授权需查当年目录"
+    ],
+    "officialUrl": "https://sph.sustech.edu.cn/about.html?lang=zh-cn&nvid=8",
+    "admissionsUrl": "https://gs.sustech.edu.cn/",
+    "admissionsNote": "韩昕昕课题组用真实世界数据评估卫生政策与服务模式，朱斌课题组研究急救和基层医疗资源布局。两条线索可用于探索 G0405 的服务可及性、资源配置和政策实施问题。若关注 G0406，需另核具体医药政策课题。研究方向不能直接推定同名专业招生。",
+    "checked": "2026-12-17",
+    "sources": [
+      {
+        "label": "南方科技大学医学院 · 公共卫生及应急管理学院",
+        "url": "https://med.sustech.edu.cn/Default/YuanXiDaoHang?ClassID=1295"
+      },
+      {
+        "label": "韩昕昕 · 卫生政策与管理课题组",
+        "url": "https://sph.sustech.edu.cn/faculty/detail/id/29.html?lang=zh-cn"
+      },
+      {
+        "label": "朱斌 · 医疗资源空间智能规划与公共健康风险时空预警",
+        "url": "https://sph.sustech.edu.cn/faculty/detail/id/37.html?lang=zh-cn"
+      }
+    ],
+    "route": "内地"
   }
 ]

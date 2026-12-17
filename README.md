@@ -1,5 +1,8 @@
 # 思娴 社医卫管科研助手
 
+[思娴卫管助手 1.10 · 方法与论文](learning-110.html) · [多轮问答](learning-110.html#chat) · [博士论文图谱](learning-110.html#atlas) · [理论与政策](learning-110.html#theory) · [学者与会议](learning-110.html#people) · [Skills 使用说明](skills/references/learning-110.md)
+
+
 [科研工作台](https://naturedu.github.io/socialmedicine/) · [项目与导师检索](https://naturedu.github.io/socialmedicine/explore.html) · [技能中心](https://naturedu.github.io/socialmedicine/skills-hub.html) · [研究方法图谱](https://naturedu.github.io/socialmedicine/method-atlas.html) · [安装包](https://naturedu.github.io/socialmedicine/downloads/socialmedicineskills.zip)
 
 [2026 年 12 月研究方法图谱](skills/references/method-atlas.md)按 10 个专题收录 123 条方法与框架，另列 4 项延伸阅读。按编号、名称、缩写或图中问题检索，例如在仓库根目录运行 `python skills/scripts/method_lookup.py F1 F11 F12`。下载技能包后，也可以离线打开 `assets/method-atlas.html`。
